@@ -1,10 +1,10 @@
 ### Components
 
-* (Header)[Header]
-* (Footer)[Footer]
-* (Navigation)[Navigation]
-  * (Navigation link)[Navigation-link]
-  * (Navigation section)[Navigation-section]
-* (Hero)[Hero]
-* (Search)[Search]
-* (Unit wordmark)[Unit-wordmark]
+* [Header](Header)
+* [Footer](Footer)
+* [Navigation](Navigation)
+  * (Navigation link](Navigation-link)
+  * (Navigation section](Navigation-section)
+* [Hero](Hero)
+* [Search](Search)
+* [Unit wordmark](Unit-wordmark)
