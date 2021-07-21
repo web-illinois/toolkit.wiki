@@ -1,0 +1,5 @@
+# `<il-search>`
+
+## Slots
+
+## Attributes
