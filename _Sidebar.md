@@ -10,7 +10,7 @@
 * [Unit wordmark](Unit-wordmark)
 * [Feature split](Feature-split)
 
-### CDN
+### CDN and Resources
 * [Toolkit](Toolkit)
 * [Recommended HTML Header](Recommended-HTML-Header)
 * [HTML Test Page](HTML-Test-Page)
