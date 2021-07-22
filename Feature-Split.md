@@ -28,7 +28,7 @@ Name | Type | Default | Description
 picture | "portrait" / "small" / "medium" / "large" | medium | The size of the picture. Portrait is the smallest, then small, then medium, then large. 
 background | string | none | This is the URL of the background image. This can be a relative path or an absolute path
 contentbackground | "gradient" / "solid" / "blue" / "white" / "orange" | gradient | The background of the content. It will change the text of the color based on the background automatically. **Solid** and **blue** are solid blue, **orange** is solid orange, **white** is white, and gradient is a blue gradient. 
-align | "left" / "right" | see description | Whether the picture is on the left or right. If you leave this blank, it will do an alternating pattern based on the element before it. 
+align | "left" / "right" | see description | Whether the picture is on the left or right. If you leave this blank, it will do an alternating pattern based on the element directly above it, starting with the picture on the left. 
 
 ## CSS Variables
 
