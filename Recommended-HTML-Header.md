@@ -1,6 +1,11 @@
 Remember to change the toolkit version number to match the version you need. 
 
 ```html
+<!-- Preconnect -->
+<link rel='dns-prefetch' href='//cdn.brand.illinois.edu' />
+<link rel='dns-prefetch' href='//cdn.disability.illinois.edu' />
+<link rel='dns-prefetch' href='//onetrust.techservices.illinois.edu' />
+
 <!-- Illinois Toolkit -->
 <link rel='icon' href='https://cdn.brand.illinois.edu/favicon.ico'>
 <link rel='stylesheet' href='https://cdn.brand.illinois.edu/toolkit/2/toolkit.css' media='all' />
