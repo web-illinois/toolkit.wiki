@@ -1,5 +1,7 @@
 Here is a full HTML Test page. You should be able to take this, paste it into a text file, and run it on your local machine. 
 
+This does have the SkipTo link, but does not have the OneTrust cookie banner.
+
 ```html
 <html>
 <head>
