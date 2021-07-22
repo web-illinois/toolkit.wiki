@@ -1,6 +1,8 @@
-Here is a full HTML Test page. You should be able to take this, paste it into a text file, and run it on your local machine. 
+Here is a full HTML Test page, connected to the dev site. You should be able to take this, paste it into a text file, and run it on your local machine. 
 
 This does have the SkipTo link, but does not have the OneTrust cookie banner.
+
+If you want to use the production version of the toolkit, make sure you change the toolkit URLs. 
 
 ```html
 <html>
@@ -15,8 +17,8 @@ This does have the SkipTo link, but does not have the OneTrust cookie banner.
 
 <!-- Illinois Toolkit -->
 <link rel="icon" href="https://cdn.brand.illinois.edu/favicon.ico">
-<link rel="stylesheet" href="https://cdn.brand.illinois.edu/toolkit/2/toolkit.css" media="all">
-<script src="https://cdn.brand.illinois.edu/toolkit/2/toolkit.js"></script>
+<link rel="stylesheet" href="https://cdn.brand.illinois.edu/toolkit/dev/toolkit.css" media="all">
+<script src="https://cdn.brand.illinois.edu/toolkit/dev/toolkit.js"></script>
 
 <!-- SkipTo link -->
 <script src="https://cdn.disability.illinois.edu/skipto.min.js"></script>
