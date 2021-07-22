@@ -1,0 +1,1 @@
+Feature Split widget adds a picture and text with an optional content background
