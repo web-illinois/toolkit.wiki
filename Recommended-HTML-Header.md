@@ -5,8 +5,8 @@ Remember to change the toolkit version number to match the version you need.
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
 <!-- Preconnect -->
-<link rel="dns-prefetch" href="https://cdn.brand.illinois.edu">
-<link rel="dns-prefetch" href="https://cdn.disability.illinois.edu">
+<link rel="dns-prefetch" href="//cdn.brand.illinois.edu">
+<link rel="dns-prefetch" href="//cdn.disability.illinois.edu">
 <link rel="dns-prefetch" href="//onetrust.techservices.illinois.edu">
 
 <!-- Illinois Toolkit -->
