@@ -13,3 +13,4 @@
 ### CDN
 * [Toolkit](Toolkit)
 * [Recommended HTML Header](Recommended-HTML-Header)
+* [HTML Test Page](HTML-Test-Page)
