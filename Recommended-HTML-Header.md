@@ -1,6 +1,9 @@
 Remember to change the toolkit version number to match the version you need. 
 
 ```html
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
 <!-- Preconnect -->
 <link rel='dns-prefetch' href='//cdn.brand.illinois.edu' />
 <link rel='dns-prefetch' href='//cdn.disability.illinois.edu' />
