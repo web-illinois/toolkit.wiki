@@ -8,4 +8,4 @@
 * [Hero](Hero)
 * [Search](Search)
 * [Unit wordmark](Unit-wordmark)
-* [Feature Split](Feature-split)
+* [Feature split](Feature-split)
