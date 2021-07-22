@@ -12,7 +12,7 @@ Remember to change the toolkit version number to match the version you need.
 <!-- Illinois Toolkit -->
 <link rel='icon' href='https://cdn.brand.illinois.edu/favicon.ico'>
 <link rel='stylesheet' href='https://cdn.brand.illinois.edu/toolkit/2/toolkit.css' media='all' />
-<script src='https://cdn.brand.illinois.edu/toolkit/2.0/toolkit.js'></script>
+<script src='https://cdn.brand.illinois.edu/toolkit/2/toolkit.js'></script>
 
 <!-- SkipTo link -->
 <script src='https://cdn.disability.illinois.edu/skipto.min.js'></script>
