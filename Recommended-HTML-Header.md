@@ -1,5 +1,3 @@
-## Recommended HTML header
-
 Remember to change the toolkit version number to match the version you need. 
 
 ```html
