@@ -11,14 +11,13 @@ Dev Codepen: https://codepen.io/il-toolkit/pen/PomJdrE
 There is one default slot, which is where the content goes. 
 
 ```html
-<il-featuresplit background="/toolkit/2.0/examples/_assets/images/hero-bg.jpg" picture="medium" contentbackground="gradient" align="left">
-<h3>Student Life</h3>
-<p>Animal sciences students extend their learning and career networks beyond
-the classroom through internships, judging teams, student organizations, undergraduate research
-projects with our faculty, as well as short- and long-term study abroad opportunities all over the world. </p>
+<il-featuresplit background="/toolkit/2.0/examples/_assets/images/hero-bg.jpg" 
+     picture="medium" contentbackground="gradient" align="left">
+<h3>Career Possibilities</h3>
+<p>Whether you see yourself working as a veterinarian or running the family farm, a degree from Animal Sciences will provide you with a hands-on education that will help you identify and solve the challenges of the future. </p>
 
-<a href="#" class="il-button">Subscribe</a>
-<a href="#" class="il-button">Find a departmental advisor</a>
+<a href="#" class="il-button">Career Possibilities</a>
+<a href="#" class="il-button">Internships</a>
  
 </il-featuresplit>
 ```
