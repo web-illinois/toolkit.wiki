@@ -14,7 +14,9 @@ There is one default slot, which is where the content goes.
 <il-featuresplit background="/toolkit/2.0/examples/_assets/images/hero-bg.jpg" 
      picture="medium" contentbackground="gradient" align="left">
 <h3>Career Possibilities</h3>
-<p>Whether you see yourself working as a veterinarian or running the family farm, a degree from Animal Sciences will provide you with a hands-on education that will help you identify and solve the challenges of the future. </p>
+<p>Whether you see yourself working as a veterinarian or running the family farm, a degree from 
+Animal Sciences will provide you with a hands-on education that will help you identify and solve 
+the challenges of the future. </p>
 
 <a href="#" class="il-button">Career Possibilities</a>
 <a href="#" class="il-button">Internships</a>
