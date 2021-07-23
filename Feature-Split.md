@@ -11,7 +11,7 @@ Dev Codepen: https://codepen.io/il-toolkit/pen/PomJdrE
 There is one default slot, which is where the content goes. 
 
 ```html
-<il-featuresplit background="/toolkit/2.0/examples/_assets/images/hero-bg.jpg">
+<il-featuresplit background="/toolkit/2.0/examples/_assets/images/hero-bg.jpg" picture="medium" contentbackground="gradient" align="left">
 <h3>Student Life</h3>
 <p>Animal sciences students extend their learning and career networks beyond
 the classroom through internships, judging teams, student organizations, undergraduate research
