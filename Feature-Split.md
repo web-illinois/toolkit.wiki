@@ -2,6 +2,8 @@
 
 Feature Split widget adds a picture on one side and text with a content background on the other side. This should be used inside the il-formatted class to ensure the HTML inside the widget is formatted correctly. 
 
+Dev Codepen: https://codepen.io/il-toolkit/pen/PomJdrE
+
 ## Slots
 
 ### Default slot
