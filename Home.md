@@ -11,6 +11,6 @@ The sidebar to the right has a list of components and how to use them. The sideb
 
 ### 7/23/2021
 
-Version 2 is up and running. You can see examples of them at https://cdn.brand.illinois.edu/toolkit/2/examples/index.html
+Version 2 (2.0.0) is up and running. You can see examples of them at https://cdn.brand.illinois.edu/toolkit/2/examples/index.html
 
 
