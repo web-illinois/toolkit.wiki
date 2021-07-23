@@ -2,6 +2,8 @@
 
 The footer component should be included at the bottom of every page of your website. It identifies the unit that administers the site, and can contain multiple sets of links and additional information.
 
+Dev Codepen: https://codepen.io/il-toolkit/pen/eYWGaZO
+
 ## Slots
 
 ### Default slot
