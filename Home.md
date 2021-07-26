@@ -5,7 +5,7 @@ The sidebar to the right has a list of components and how to use them. The sideb
 ## Helpful links
 
 * [Examples](https://cdn.brand.illinois.edu/toolkit/dev/examples/index.html): This includes screenshots and real-life examples.
-* [Codepen](https://codepen.io/collection/pgJooe): This allows you to add your own content and see how it works. 
+* [Codepen](https://codepen.io/il-toolkit): This allows you to add your own content and see how it works. 
 
 ## Notes 
 
