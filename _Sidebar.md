@@ -9,15 +9,17 @@
 
 ### Components reference
 
-* [Header](Header)
-* [Footer](Footer)
-* [Navigation](Navigation)
-  * [Navigation link](Navigation-link)
-  * [Navigation section](Navigation-section)
-* [Hero](Hero)
-* [Search](Search)
-* [Unit wordmark](Unit-wordmark)
-* [Feature split](Feature-split)
+* [il-breadcrumb](Breadcrumb)
+* [il-breadcrumbs](Breadcrumbs)
+* [il-feature-split](Feature-split)
+* [il-footer](Footer)
+* [il-header](Header)
+* [il-hero](Hero)
+* [il-navigation](Navigation)
+* [il-navigation-link](Navigation-link)
+* [il-navigation-section](Navigation-section)
+* [il-search](Search)
+* [il-unit-wordmark](Unit-wordmark)
 
 ### CDN and resources
 * [Toolkit](Toolkit)
