@@ -26,4 +26,6 @@
 
 ### Developers
 
-* [Style guide](Style-guide)
+* Source code
+* Tests
+* [Toolkit style guide](Toolkit-style-guide)
