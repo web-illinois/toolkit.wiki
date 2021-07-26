@@ -1,4 +1,4 @@
-## Toolkit documentation
+## Documentation
 
 ### Usage
 
