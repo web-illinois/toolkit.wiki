@@ -17,6 +17,7 @@
 
 ### Components reference
 
+* [il-back-to-top](Back-to-top)
 * [il-breadcrumb](Breadcrumb)
 * [il-breadcrumbs](Breadcrumbs)
 * [il-feature-split](Feature-split)
