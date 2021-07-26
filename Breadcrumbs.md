@@ -18,3 +18,9 @@ The default slot contains the list of page breadcrumbs, represented by [il-bread
   <il-breadcrumb current>Degree programs</il-breadcrumbs>
 </il-breadcrumbs>
 ```
+
+## Attributes
+
+Name | Type | Default | Description
+---- | ---- | ------- | -----------
+title | string | "You are here" | The heading for the breadcrumbs section, provided for accessibility purposes.
