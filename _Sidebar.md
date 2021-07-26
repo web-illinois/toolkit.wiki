@@ -1,5 +1,12 @@
 ## Documentation
 
+### About the toolkit
+
+* Stylesheets
+* Fonts
+* Icons
+* Web components
+
 ### Usage
 
 * Getting started
@@ -7,13 +14,6 @@
 * Adding a header
 * Adding a footer
 * Adding a section navigation
-
-### Toolkit contents
-
-* Stylesheets
-* Fonts
-* Icons
-* Web components
 
 ### Components reference
 
