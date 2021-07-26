@@ -1,4 +1,13 @@
-### Components
+## Toolkit documentation
+
+### Usage
+
+* Creating a page
+* Adding a header
+* Adding a footer
+* Adding a section navigation
+
+### Components reference
 
 * [Header](Header)
 * [Footer](Footer)
@@ -10,7 +19,11 @@
 * [Unit wordmark](Unit-wordmark)
 * [Feature split](Feature-split)
 
-### CDN and Resources
+### CDN and resources
 * [Toolkit](Toolkit)
 * [Recommended HTML Header](Recommended-HTML-Header)
 * [HTML Test Page](HTML-Test-Page)
+
+### Developers
+
+* [Style guide](Style-guide)
