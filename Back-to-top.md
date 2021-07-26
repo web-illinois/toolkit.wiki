@@ -21,7 +21,7 @@ Name | Type | Default | Description
 target | string | null | The ID of the element which represents the top of the page. If provided, the page will scroll to this element.
 alt | string | "Back to top" | The accessible text label of the button
 
-### CSS properties
+## CSS properties
 
 Name | Default | Description
 ---- | ------- | -----------
