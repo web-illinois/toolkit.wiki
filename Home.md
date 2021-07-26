@@ -2,10 +2,10 @@ Welcome to the toolkit wiki!
 
 The sidebar to the right has a list of components and how to use them. The sidebar also has common resources and a description of the CDN. 
 
-## Development Links
+## Helpful links
 
-* https://cdn.brand.illinois.edu/toolkit/dev/examples/index.html: The latest development version examples. This includes screenshots and real-life examples.
-* https://codepen.io/collection/pgJooe: Codepen versions of the development web components. This allows you to add your own content and see how it works. 
+* [Examples](https://cdn.brand.illinois.edu/toolkit/dev/examples/index.html): This includes screenshots and real-life examples.
+* [Codepen](https://codepen.io/collection/pgJooe): This allows you to add your own content and see how it works. 
 
 ## Notes 
 
