@@ -1,0 +1,51 @@
+# `<il-image-feature>`
+
+Feature Split widget adds a picture on one side and text with a content background on the other side. This should be used inside the il-formatted class to ensure the HTML inside the widget is formatted correctly. 
+
+Dev Codepen: https://codepen.io/il-toolkit/pen/PomJdrE
+
+## Slots
+
+### Default slot
+
+There is one default slot, which is where the content goes. 
+
+```html
+<il-image-feature src="/_assets/images/hero-bg.jpg">
+<h3>Career Possibilities</h3>
+<p>Whether you see yourself working as a veterinarian or running the family farm, a degree from 
+Animal Sciences will provide you with a hands-on education that will help you identify and solve 
+the challenges of the future. </p>
+
+<a href="#" class="il-button">Career Possibilities</a>
+<a href="#" class="il-button">Internships</a>
+ 
+</il-image-feature>
+```
+
+```html
+<il-image-feature src="/_assets/images/hero-bg.jpg" size="large" align="left" background="solid">
+<h3>Career Possibilities</h3>
+<p>Whether you see yourself working as a veterinarian or running the family farm, a degree from 
+Animal Sciences will provide you with a hands-on education that will help you identify and solve 
+the challenges of the future. </p>
+
+<a href="#" class="il-button">Career Possibilities</a>
+<a href="#" class="il-button">Internships</a>
+ 
+</il-image-feature>
+```
+
+## Attributes
+
+Name | Type | Default | Description
+---- | ---- | ------- | -----------
+size | _portrait_ <br> _small_ <br> _medium_ <br> _large_ | medium | The size of the image. Portrait is the smallest, then small, then medium, then large. 
+src | string | none | This is the URL of the background image. This can be a relative path or an absolute path
+alt | string | none | This is alternative text for the background image. If this is a decorative image, it can be left blank. 
+background | _gradient_ <br> _solid_ <br> _blue_ <br> _white_ <br> _orange_ | gradient | The background of the content. It will change the text of the color based on the background automatically. **Solid** and **blue** are solid blue, **orange** is solid orange, **white** is white, and gradient is a blue gradient. 
+align | _left_ <br> _right_ | see description | Whether the picture is on the left or right. If you leave this blank, it will do an alternating pattern based on the element directly above it, starting with the picture on the left. 
+
+## CSS Variables
+
+N/A
