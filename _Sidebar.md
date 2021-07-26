@@ -2,10 +2,18 @@
 
 ### Usage
 
+* Getting started
 * Creating a page
 * Adding a header
 * Adding a footer
 * Adding a section navigation
+
+### Toolkit contents
+
+* Stylesheets
+* Fonts
+* Icons
+* Web components
 
 ### Components reference
 
