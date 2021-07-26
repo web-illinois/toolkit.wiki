@@ -41,8 +41,8 @@ the challenges of the future. </p>
 Name | Type | Default | Description
 ---- | ---- | ------- | -----------
 size | _portrait_ <br> _small_ <br> _medium_ <br> _large_ | medium | The size of the image. Portrait is the smallest, then small, then medium, then large. 
-src | string | none | This is the URL of the background image. This can be a relative path or an absolute path
-alt | string | none | This is alternative text for the background image. If this is a decorative image, it can be left blank. 
+src | URL | none | This is the URL of the background image. This can be a relative path or an absolute path
+alt | text | none | This is alternative text for the background image. If this is a decorative image, it can be left blank. 
 background | _gradient_ <br> _solid_ <br> _blue_ <br> _white_ <br> _orange_ | gradient | The background of the content. It will change the text of the color based on the background automatically. **Solid** and **blue** are solid blue, **orange** is solid orange, **white** is white, and gradient is a blue gradient. 
 align | _left_ <br> _right_ | see description | Whether the picture is on the left or right. If you leave this blank, it will do an alternating pattern based on the element directly above it, starting with the picture on the left. 
 
