@@ -1,4 +1,4 @@
-# `<il-featuresplit>`
+# `<il-feature-split>`
 
 Feature Split widget adds a picture on one side and text with a content background on the other side. This should be used inside the il-formatted class to ensure the HTML inside the widget is formatted correctly. 
 
@@ -11,7 +11,7 @@ Dev Codepen: https://codepen.io/il-toolkit/pen/PomJdrE
 There is one default slot, which is where the content goes. 
 
 ```html
-<il-featuresplit background="/toolkit/2.0/examples/_assets/images/hero-bg.jpg" 
+<il-feature-split background="/toolkit/2.0/examples/_assets/images/hero-bg.jpg" 
      picture="medium" contentbackground="gradient" align="left">
 <h3>Career Possibilities</h3>
 <p>Whether you see yourself working as a veterinarian or running the family farm, a degree from 
@@ -21,7 +21,7 @@ the challenges of the future. </p>
 <a href="#" class="il-button">Career Possibilities</a>
 <a href="#" class="il-button">Internships</a>
  
-</il-featuresplit>
+</il-feature-split>
 ```
 
 ## Attributes
