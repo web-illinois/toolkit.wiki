@@ -2,7 +2,7 @@
 
 ### About the toolkit
 
-* Stylesheets
+* [stylesheets](Stylesheets)
 * Fonts
 * Icons
 * Web components
