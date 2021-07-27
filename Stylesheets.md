@@ -20,6 +20,22 @@ This makes an item invisible to sighted users while still being available for sc
 
 This sets all children of this item as formatted in Illinois colors and fonts. This includes headings, paragraphs, anchors, tables, ordered lists, unordered lists, and definitions. 
 
+### il-main
+
+To be added.
+
+### il-content-with-section-nav 
+
+To be added.
+
+### il-section-nav
+
+To be added.
+
+### il-content
+
+To be added.
+
 ## CSS Variables
 
 --il-content-max-width: Maximum width of the content
