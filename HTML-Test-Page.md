@@ -31,11 +31,6 @@ If you want to use the production version of the toolkit, make sure you change t
 </header>
 <main>
     <!-- Insert Body information here here -->
-
-<div class="il-formatted">
-    <!-- Insert Formatted Body information here here -->
-
-</div>
 </main>
 <footer>
         <!-- Insert Footer information here here -->
