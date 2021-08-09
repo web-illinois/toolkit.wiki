@@ -31,7 +31,7 @@
 * [il-unit-wordmark](Unit-wordmark)
 
 ### CDN and resources
-* [Toolkit](Toolkit)
+* [Toolkit - includes paths](Toolkit)
 * [Recommended HTML Header](Recommended-HTML-Header)
 * [HTML Test Page](HTML-Test-Page)
 
