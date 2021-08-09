@@ -4,15 +4,17 @@ The sidebar to the right has a list of components and how to use them. The sideb
 
 ## Helpful links
 
-* [Examples](https://cdn.brand.illinois.edu/toolkit/dev/examples/index.html): This includes screenshots and real-life examples.
-* [Codepen](https://codepen.io/il-toolkit): This allows you to add your own content and see how it works. 
+* [Examples](https://cdn.brand.illinois.edu/toolkit/dev/examples/index.html): This includes screenshots and real-life examples, pulling from the dev code.
+* [Codepen](https://codepen.io/il-toolkit): This allows you to add your own content and see how it works, pulling from the dev code. 
 
 ## Notes 
 
 ### 7/23/2021
 
-Version 2 (2.0.0) is up and running. You can see examples of them at https://cdn.brand.illinois.edu/toolkit/2/examples/index.html
+Version 2 (2.0.0) is up and running. You can see examples of them at https://cdn.brand.illinois.edu/toolkit/2.0/examples/index.html
 
 ### 8/9/2021
 
-Version 2.1 (2.1) is up and running, and major version 2 has been upgraded to version 2.1. You can see examples of them at https://cdn.brand.illinois.edu/toolkit/2/examples/index.html
+Version 2.1 (2.1) is up and running, and major version 2 has been upgraded to version 2.1.
+* Examples: https://cdn.brand.illinois.edu/toolkit/2.1/examples/index.html
+* Codepen: https://codepen.io/collection/kNYJOK
