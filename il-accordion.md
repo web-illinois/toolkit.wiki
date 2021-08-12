@@ -21,8 +21,8 @@ Being a class, there is only the single "slot"
 
 Name | Type | Default | Description
 ---- | ---- | ------- | -----------
-class | _il-accordion_multiple_ <br> _il-accordion_ | il-accordion_multiple | Whether only one can be open at one time, or if multiple accordion items can be opened at once. 
-class | _il-details-solid_ <br> _il-details-bordered_ | il-details-solid | Whether the summary is a solid gray and the details are white, or everything is white with a blue border
+class | _il&#8209;accordion_multiple_ <br> _il&#8209;accordion_ | il&#8209;accordion_multiple | Whether only one can be open at one time, or if multiple accordion items can be opened at once. 
+class | _il&#8209;details-solid_ <br> _il&#8209;details-bordered_ | il&#8209;details-solid | Whether the summary is a solid gray and the details are white, or everything is white with a blue border
 
 ## CSS Variables
 
