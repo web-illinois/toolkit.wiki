@@ -18,7 +18,7 @@ You may deploy code from a branch outside develop by releasing it as a "vx.y.z-f
 
 ## Production
 
-When you are ready to deploy to production, create a pull request from develop to main. Then, mark the code in the main branch with a "vx.y.z" release with the same tag name. This will deploy the code matching the release on the AWS server, and it will also overwrite the major and minor version. Do not reuse tag names.
+When you are ready to deploy to production, create a pull request from develop to main. Then, mark the code in the main branch with a "vx.y.z" release with the same tag name. This will deploy the code matching the release on the AWS server, and it will also overwrite the major and minor version. Do not reuse release names or tag names.
 
 Once you have done this, 
 * Make a note in the wiki saying the new release is done. 
