@@ -22,4 +22,4 @@ When you are ready to deploy to production, create a pull request from develop t
 
 Once you have done this, 
 * Make a note in the wiki saying the new release is done. 
-* Create codepens from the develop to the new release if you are updating a minor release. 
+* Create codepens from the develop to the new release if you are updating a major or minor release. 
