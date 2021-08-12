@@ -2,6 +2,7 @@
 
 We are using the [Semantic Versioning specification](https://semver.org/) for our versioning methodology. This means:
 * Once we deploy a specific version, it will not change. If for some reason, _2.0.0_ breaks the entire university website, we'll upgrade to _2.0.1_. 
+* Our naming convention for our toolkit is {major}.{minor}.{patch}.
 * The minor version will change when we add new, backwards compatible functionality. 
 * The major version will change when we add new functionality that is not backwards compatible or if we remove existing functionality. 
 
