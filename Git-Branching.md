@@ -1,0 +1,25 @@
+## Branches
+
+* **main**: this is the latest code
+* **develop**: this is the code that is getting merged to main. 
+* **components/xxxxxxx**: this is work on a specific component.
+
+## Development
+
+When you are done working on code that is planned to go to the next release, merge that code to the develop branch. This will update the /dev/ code on the AWS server. You will need a code review or administrator access to bypass code review. 
+
+**Do not deploy code to the develop branch that is not going to the next release.** 
+
+## Beta Testing
+
+When you are ready for beta testing, first make sure all the code has been pushed to the develop branch. Mark the code in the develop branch with a "vx.y.z-betaX" release with the same tag name. Use the format from [the Semantic Versioning specification](https://semver.org/). This will deploy the code matching the release on the AWS server. Do not reuse releasenames. Make a note in the wiki saying the new release is done. 
+
+You may deploy code from a branch outside develop by tagging it with a "vx.y.z-featureX". However, please talk with the team before doing this. Do not reuse tag names.
+
+## Production
+
+When you are ready to deploy to production, create a pull request from develop to main. Then, mark the code in the main branch with a "vx.y.z" release with the same tag name. This will deploy the code matching the release on the AWS server, and it will also overwrite the major and minor version. Do not reuse tag names.
+
+Once you have done this, 
+* Make a note in the wiki saying the new release is done. 
+* Create codepens from the develop to the new release if you are updating a minor release. 
