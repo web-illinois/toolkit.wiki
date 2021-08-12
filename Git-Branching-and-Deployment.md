@@ -1,8 +1,8 @@
 ## Branches
 
-* **main**: this is the latest code
-* **develop**: this is the code that is getting merged to main. 
-* **components/xxxxxxx**: this is work on a specific component.
+* **main**: this is the latest code. If there is a patch, it will most likely be a branch that comes from main. 
+* **develop**: this is the code that is going to be the next release. It will be merged to main. 
+* **components/xxxxxxx**: this is work on a specific component. This may or may not be in the next release. 
 
 ## Development
 
