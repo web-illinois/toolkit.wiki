@@ -12,9 +12,9 @@ When you are done working on code that is planned to go to the next release, mer
 
 ## Beta Testing
 
-When you are ready for beta testing, first make sure all the code has been pushed to the develop branch. Mark the code in the develop branch with a "vx.y.z-betaX" release with the same tag name. Use the format from [the Semantic Versioning specification](https://semver.org/). This will deploy the code matching the release on the AWS server. Do not reuse releasenames. Make a note in the wiki saying the new release is done. 
+When you are ready for beta testing, first make sure all the code has been pushed to the develop branch. Mark the code in the develop branch with a "vx.y.z-betaX" release with the same tag name. Use the format from [the Semantic Versioning specification](https://semver.org/). This will deploy the code matching the release on the AWS server. Do not reuse release names or tag names. Make a note in the wiki saying the new pre-release is done. 
 
-You may deploy code from a branch outside develop by tagging it with a "vx.y.z-featureX". However, please talk with the team before doing this. Do not reuse tag names.
+You may deploy code from a branch outside develop by releasing it as a "vx.y.z-featureX" with a matching tag name. However, please talk with the team before doing this. Do not reuse release names or tag names.
 
 ## Production
 
