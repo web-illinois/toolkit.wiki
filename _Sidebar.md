@@ -29,6 +29,7 @@
 * [il-navigation-link](Navigation-link)
 * [il-navigation-section](Navigation-section)
 * [il-search](Search)
+* [il-section-nav](Section-navigation)
 * [il-unit-wordmark](Unit-wordmark)
 
 ### CDN and resources
