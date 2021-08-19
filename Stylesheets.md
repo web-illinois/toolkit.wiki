@@ -8,21 +8,13 @@ The stylesheet contains all of the formatting for the web components.
 
 ## Special classes
 
-### il-accordion, il-accordion-multiple, il-details-solid, il-details-bordered
+### il-formatted
 
-These are special classes used in a div around a details / summary tag group. See [il-accordion](Accordion) for more information.
-
-### il-button
-
-This creates a button from a `<a>` or `<button>` tag. See [il-button](Button) for more information.
+This sets all children of this item as formatted in Illinois colors and fonts. This includes headings, paragraphs, anchors, tables, ordered lists, unordered lists, and definitions. 
 
 ### il-invisible
 
 This makes an item invisible to sighted users while still being available for screen readers. 
-
-### il-formatted
-
-This sets all children of this item as formatted in Illinois colors and fonts. This includes headings, paragraphs, anchors, tables, ordered lists, unordered lists, and definitions. 
 
 ### il-page, il-main
 
@@ -31,6 +23,15 @@ This sets the body information with a standard `<header>` and `<footer>`. The "i
 ### il-content-with-section-nav, il-section-nav, il-content
 
 This sets the tags to accommodate a section navigation. See [il-section-nav](Section-navigation) for more information. 
+
+### il-accordion, il-accordion-multiple, il-details-solid, il-details-bordered
+
+These are special classes used in a div around a details / summary tag group. See [il-accordion](Accordion) for more information.
+
+### il-button
+
+This creates a button from a `<a>` or `<button>` tag. See [il-button](Button) for more information.
+
 
 ## CSS Variables
 
