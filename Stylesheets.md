@@ -30,7 +30,7 @@ This sets the body information with a standard `<header>` and `<footer>`. The "i
 
 ### il-content-with-section-nav, il-section-nav, il-content
 
-This sets the tags to accommodate a section navigation. See [il-section-nav](Section Navigation) for more information. 
+This sets the tags to accommodate a section navigation. See [il-section-nav](Section-navigation) for more information. 
 
 ## CSS Variables
 
