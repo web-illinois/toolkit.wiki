@@ -11,7 +11,6 @@ Being a class, there is only the single "slot"
 ```html
 <a class="il-button" href="https://illinois.edu">View Our College</a>
 <button class="il-button" onclick="alert('form sent');>Send the Things</button>
-
 ```
 
 ## Attributes
