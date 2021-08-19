@@ -2,6 +2,8 @@
 
 The hero component is used at the top of major site pages.
 
+Dev Codepen: https://codepen.io/il-toolkit/pen/NWjQpyO
+
 ## Slots
 
 This component has one default content slot.
