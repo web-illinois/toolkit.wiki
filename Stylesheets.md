@@ -10,11 +10,11 @@ The stylesheet contains all of the formatting for the web components.
 
 ### il-accordion, il-accordion-multiple, il-details-solid, il-details-bordered
 
-These are special classes used in a div around a details / summary tag group. See [il-accordion](Accordion) for more information
+These are special classes used in a div around a details / summary tag group. See [il-accordion](Accordion) for more information.
 
 ### il-button
 
-This creates a button from a `<a>` or `<button>` tag. The default value is a white button with blue text and a blue border, with a hover/focus of blue background and white text. Examples are at https://cdn.brand.illinois.edu/toolkit/dev/examples/stylesheets/buttons/index.html. See [il-button](Button) for more information
+This creates a button from a `<a>` or `<button>` tag. See [il-button](Button) for more information.
 
 ### il-invisible
 
@@ -24,21 +24,13 @@ This makes an item invisible to sighted users while still being available for sc
 
 This sets all children of this item as formatted in Illinois colors and fonts. This includes headings, paragraphs, anchors, tables, ordered lists, unordered lists, and definitions. 
 
-### il-main
+### il-page, il-main
 
-To be added.
+This sets the body information with a standard `<header>` and `<footer>`. The "il-page" should be placed on the `<body>` tag, ad the "il-main" should be placed on the tag containing all the information between the `<header>` and `<footer>` tag.
 
-### il-content-with-section-nav 
+### il-content-with-section-nav, il-section-nav, il-content
 
-To be added.
-
-### il-section-nav
-
-To be added.
-
-### il-content
-
-To be added.
+This sets the tags to accommodate a section navigation. See [il-section-nav](Section Navigation) for more information. 
 
 ## CSS Variables
 
