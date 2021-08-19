@@ -21,6 +21,7 @@
 * [il-back-to-top](Back-to-top)
 * [il-breadcrumb](Breadcrumb)
 * [il-breadcrumbs](Breadcrumbs)
+* [il-buttons](Buttons)
 * [il-image-feature](Image-feature)
 * [il-footer](Footer)
 * [il-header](Header)
