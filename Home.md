@@ -5,7 +5,7 @@ The sidebar to the right has a list of components and how to use them. The sideb
 ## Helpful links
 
 * [Examples](https://cdn.brand.illinois.edu/toolkit/dev/examples/index.html): This includes screenshots and real-life examples, pulling from the dev code.
-* [Codepen](https://codepen.io/il-toolkit): This allows you to add your own content and see how it works, pulling from the dev code. 
+* [Codepen](https://go.illinois.edu/webtoolkit-codepen): This allows you to add your own content and see how it works, also pulling from the dev code. You can also access [the entire il-toolkit codepen)[https://codepen.io/il-toolkit], which also has the minor production versions.
 
 ## Notes 
 
