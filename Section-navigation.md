@@ -2,7 +2,7 @@
 
 The section navigation component is a sidebar that can be added for additional navigation (either sibling pages, or child pages). In a mobile view, it collapses to a dropdown. 
 
-Dev Codepen: TBD
+Dev Codepen: https://codepen.io/il-toolkit/pen/QWveprz
 
 ## Slots
 
