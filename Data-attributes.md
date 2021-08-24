@@ -4,6 +4,8 @@ If you add a data-il attribute to an anchor or button, our javascript will updat
 
 If you add a data-il attribute that does not exist, the anchor or button will be hidden. 
 
+You can add additional classes to the anchor or button, and this javascript will keep this. 
+
 Data-* is from https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/data-*. 
 
 Dev Codepen: https://codepen.io/il-toolkit/pen/vYZYqyz
