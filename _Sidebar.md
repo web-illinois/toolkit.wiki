@@ -5,6 +5,7 @@
 * [Stylesheets](stylesheets)
 * Fonts
 * Icons
+* [Data Attributes](Data-attributes)
 * Web components
 
 ### Usage
