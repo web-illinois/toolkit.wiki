@@ -26,7 +26,7 @@ data-il | _accessibility_ <br> _cookies_ <br> _copyright_ <br> _privacy_ | N/A |
 
 ### data-il and "cookies"
 
-Note that the cookies _data-il_ sets an ID, so this can only be used on one page. This is traditionally on the footer. 
+Note that the cookies _data-il_ sets an ID, so this can only be used once per page (because IDs need to be unique). This is traditionally on the footer. 
 
 ## CSS Variables
 
