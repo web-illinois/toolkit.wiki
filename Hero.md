@@ -27,5 +27,12 @@ The default content slot contains a title and an optional list of links.
 Name | Type | Default | Description
 ---- | ---- | ------- | -----------
 align | string | "center" | Specifies how the text should be aligned within the component. Can be any combination of "center", "left", "right", "top", and "bottom".
+alt | string | "" | Optional alt text for the hero image (see note).
 color | string | "blue" | The color scheme of the component. Can be either "blue" (blue background with orange buttons) or "orange" (orange background with blue buttons)
 background | string | null | The URL of an image to be used as the background of the component.
+
+## Alt text
+
+For the most part information in the hero component is provided by the text, with the image being decorative in nature. In these cases, it is not necessary to provide alt text for the image, be additional noise that would interfere in orienting visitors to the page that just loaded.
+
+In cases where the image provides additional information that is important to users, the alt text attribute should be used to provide this information to blind visitors.
