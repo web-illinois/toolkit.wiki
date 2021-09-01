@@ -9,6 +9,12 @@ The sidebar to the right has a list of components and how to use them. The sideb
 
 ## Notes 
 
+### 9/1/2021
+
+Version 2.2 is up and running, and major version 2 has been upgraded to version 2.2.
+* Examples: https://cdn.brand.illinois.edu/toolkit/2.2/examples/index.html
+* Codepen: https://codepen.io/collection/jbWVkJ
+
 ### 8/9/2021
 
 Version 2.1 (2.1) is up and running, and major version 2 has been upgraded to version 2.1.
