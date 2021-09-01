@@ -24,6 +24,10 @@ Name | Type | Default | Description
 ---- | ---- | ------- | -----------
 data-il | _accessibility_ <br> _cookies_ <br> _copyright_ <br> _privacy_ | N/A | Link information. Note that "cookies" should be used with a button only.
 
+## Cookie information
+
+Note that the cookie _data-il_ sets an ID, so this can only be used on one page. This is traditionally on the footer. 
+
 ## CSS Variables
 
 None
