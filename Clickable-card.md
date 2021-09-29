@@ -28,7 +28,7 @@ Name | Type | Default | Description
 src | string | none (required) | The image src. Can be a relative or absolute path. 
 href | string | none (required) | The link href. Can be a relative or absolute path. 
 background | _white_ <br> _blue_  | _white_ | The background of the are where the text is. Blue is a blue background with white text, white is a white background with orange and near-black text. 
-width | string | none | The width of the card. If this is omitted, it will be the full width of the containing item.
+width | string | none | The width of the card. This is in standard CSS size notation (pixels, percentage, em, rem, vh, vw). If this is omitted, it will be the full width of the containing item.
 alt | string | none | Alternate text for the image. Under most circumstances, this can be left blank. 
 
 ## CSS Variables
