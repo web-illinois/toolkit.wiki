@@ -1,6 +1,6 @@
 # `<il-image-feature>`
 
-The Image Feature component adds a picture on one side and text with a background on the other side. This should be used inside the il-formatted class to ensure the HTML inside the component is formatted correctly. 
+The Image Feature component adds a picture on one side and text with a background on the other side. 
 
 Dev Codepen: https://codepen.io/il-toolkit/pen/PomJdrE
 
@@ -49,3 +49,7 @@ align | _left_ <br> _right_ | see description | Whether the picture is on the le
 ## CSS Variables
 
 N/A
+
+## Notes and Usage
+
+This should be used inside the il-formatted class to ensure the HTML inside the component is formatted correctly. 
