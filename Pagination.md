@@ -2,6 +2,8 @@
 
 The pagination component creates a set of links for navigating paged content.
 
+Dev CodePen: https://codepen.io/il-toolkit/pen/LYLqrgQ
+
 ## Attributes
 
 Name | Type | Default | Description
