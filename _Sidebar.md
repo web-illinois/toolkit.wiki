@@ -23,6 +23,7 @@
 * [il-breadcrumbs](Breadcrumbs)
 * [il-breadcrumbs-page](Breadcrumb)
 * [il-button](Button)
+* [il-clickable-card](Clickable-card)
 * [il-footer](Footer)
 * [il-header](Header)
 * [il-hero](Hero)
@@ -30,9 +31,11 @@
 * [il-navigation](Navigation)
 * [il-navigation-link](Navigation-link)
 * [il-navigation-section](Navigation-section)
+* [il-pagination](Pagination)
 * [il-search](Search)
 * [il-section-nav](Section-navigation)
 * [il-unit-wordmark](Unit-wordmark)
+* [il-video-feature](Video-feature)
 
 ### CDN and resources
 * [Toolkit - includes paths](Toolkit)
