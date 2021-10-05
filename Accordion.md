@@ -5,7 +5,8 @@ This is a class surrounding the details/summary tag that makes the grouped detai
 Dev Codepen: https://codepen.io/il-toolkit/pen/MWmxJOg
 
 Example image (Oct. 5, 2021, [more styles are also available at Accordion Details](https://cdn.brand.illinois.edu/toolkit/dev/examples/stylesheets/accordion/index.html))
-![Solid accordion, all segments closed, top segment selected](https://raw.githubusercontent.com/web-illinois/toolkit/main/documentation-images/components-reference/il-accordion.png)
+<br>
+<img src="https://raw.githubusercontent.com/web-illinois/toolkit/main/documentation-images/components-reference/il-accordion.png" alt="Solid accordion, all segments closed, top segment selected" width=400px>
 
 ## Slots
 
