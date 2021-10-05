@@ -4,6 +4,10 @@ Provides a collection of breadcrumbs that show the current position in the site 
 
 Dev Codepen: https://codepen.io/il-toolkit/pen/BaRXRNM
 
+Example image (Oct. 5, 2021):
+
+![Four linked breadcrumbs separated by chevrons](https://raw.githubusercontent.com/web-illinois/toolkit/main/documentation-images/components-reference/il-breadcrumbs.png)
+
 ## Slots
 
 The breadcrumbs component contains only one content slot.
