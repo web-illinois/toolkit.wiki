@@ -4,7 +4,7 @@ This is a class for anchors and buttons to be styled correctly.
 
 Example image (Oct. 5, 2021):
 
-![Four buttons - blue, orange, blue outline, and orange outline](https://raw.githubusercontent.com/web-illinois/toolkit/main/documentation-images/components-reference/il-button.png)
+<img src="https://raw.githubusercontent.com/web-illinois/toolkit/main/documentation-images/components-reference/il-button.png" alt="Four buttons - blue, orange, blue outline, and orange outline" width=400px>
 
 Dev Codepen: https://codepen.io/il-toolkit/pen/poPMeGM
 
