@@ -2,6 +2,9 @@
 
 The back-to-top component provides a button which takes the visitor to the top of the page.
 
+Example image (Oct. 5, 2021)
+![The Back to Top arrow appears when you have scrolled down a page.](https://raw.githubusercontent.com/web-illinois/toolkit/main/documentation-images/components-reference/il-back-to-top.png)
+
 ```html
 <il-back-to-top />
 
