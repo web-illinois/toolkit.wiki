@@ -2,7 +2,7 @@
 
 This is a class for anchors and buttons to be styled correctly. 
 
-Example image (Oct. 5, 2021):
+Example image (ver. 2.3, Oct. 5, 2021):
 
 <img src="https://raw.githubusercontent.com/web-illinois/toolkit/main/documentation-images/components-reference/il-button.png" alt="Four buttons - blue, orange, blue outline, and orange outline" width=400px>
 
