@@ -4,6 +4,10 @@ The hero component is used at the top of major site pages.
 
 Dev Codepen: https://codepen.io/il-toolkit/pen/NWjQpyO
 
+Example image (ver. 2.3, Oct. 5, 2021, [more styles are also available at Examples under Components:Hero](https://cdn.brand.illinois.edu/toolkit/dev/examples/index.html))
+<br>
+<img src="https://raw.githubusercontent.com/web-illinois/toolkit/main/documentation-images/components-reference/il-hero.png" alt="Large image with white headline text and three buttons" width=400px>
+
 ## Slots
 
 This component has one default content slot.
