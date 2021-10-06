@@ -4,7 +4,7 @@ This is a class surrounding the details/summary tag that makes the grouped detai
 
 Dev Codepen: https://codepen.io/il-toolkit/pen/MWmxJOg
 
-Example image (Oct. 5, 2021, [more styles are also available at Accordion Details](https://cdn.brand.illinois.edu/toolkit/dev/examples/stylesheets/accordion/index.html))
+Example image (Oct. 5, 2021, ver. 2.3, [more styles are also available at Accordion Details](https://cdn.brand.illinois.edu/toolkit/dev/examples/stylesheets/accordion/index.html))
 <br>
 <img src="https://raw.githubusercontent.com/web-illinois/toolkit/main/documentation-images/components-reference/il-accordion.png" alt="Solid accordion, all segments closed, top segment selected" width=400px>
 
