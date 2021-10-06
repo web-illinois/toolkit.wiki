@@ -2,6 +2,11 @@
 
 This is a component within the header section
 
+Example image (ver. 2.3, Oct. 5, 2021)
+
+![The search box and magnifying glass.](https://raw.githubusercontent.com/web-illinois/toolkit/main/documentation-images/components-reference/il-search.png)
+
+
 Example: 
 
 ```html
