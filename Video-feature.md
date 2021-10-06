@@ -4,6 +4,11 @@ The Video Feature component adds an externally-hosted video on one side and text
 
 Dev Codepen: https://codepen.io/il-toolkit/pen/qBjgYGa
 
+Example image (ver. 2.3, Oct. 5, 2021, [more styles are also available at Examples under Components:Video feature](https://cdn.brand.illinois.edu/toolkit/dev/examples/index.html))
+<br>
+<img src="https://raw.githubusercontent.com/web-illinois/toolkit/main/documentation-images/components-reference/il-video-feature.png" alt="A video of President Obama next to a blue field with text and buttons" width=400px>
+
+
 ## Slots
 
 ### Default slot
