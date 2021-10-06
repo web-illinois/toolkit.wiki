@@ -4,7 +4,7 @@ Groups an image, link, and text into a nice looking accessible card. The image w
 
 Dev Codepen: https://codepen.io/il-toolkit/pen/XWgBzzX
 
-Example image (Oct. 5, 2021, [more styles are also available at Clickable Card Details](https://cdn.brand.illinois.edu/toolkit/dev/examples/components/clickable-card/default/index.html))
+Example image (Oct. 5, 2021, v. 2.3, [more styles are also available at Clickable Card Details](https://cdn.brand.illinois.edu/toolkit/dev/examples/components/clickable-card/default/index.html))
 <br>
 <img src="https://raw.githubusercontent.com/web-illinois/toolkit/main/documentation-images/components-reference/il-clickable-card.png" alt="Image followed by headline and text within a clickable card enclosure" width=400px>
 
