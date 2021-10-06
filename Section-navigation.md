@@ -4,6 +4,10 @@ The section navigation component is a sidebar that can be added for additional n
 
 Dev Codepen: https://codepen.io/il-toolkit/pen/QWveprz
 
+Example image (ver. 2.3, Oct. 5, 2021, [more styles are also available at Examples under Components:Section Navigation](https://cdn.brand.illinois.edu/toolkit/dev/examples/index.html))
+<br>
+<img src="https://raw.githubusercontent.com/web-illinois/toolkit/main/documentation-images/components-reference/il-section-nav.png" alt="A left-side navigation menu with multiple nested links below it" width=400px>
+
 ## Slots
 
 ### Default slot
