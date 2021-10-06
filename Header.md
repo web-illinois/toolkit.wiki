@@ -4,6 +4,10 @@ The header component should be included at the top of every page on your website
 
 Dev Codepen: https://codepen.io/il-toolkit/pen/yLbzWJd
 
+Example image (ver. 2.3, Oct. 5, 2021, [more styles are also available at Examples under Components:Header](https://cdn.brand.illinois.edu/toolkit/dev/examples/index.html))
+<br>
+<img src="https://raw.githubusercontent.com/web-illinois/toolkit/main/documentation-images/components-reference/il-header.png" alt="Header part of website with unit title, menu, and search box" width=400px>
+
 ## Slots
 
 ### Default slot
