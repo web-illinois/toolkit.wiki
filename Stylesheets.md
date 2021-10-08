@@ -32,6 +32,10 @@ These are special classes used in a div around a details / summary tag group. Se
 
 This creates a button from a `<a>` or `<button>` tag. See [il-button](Button) for more information.
 
+### il-icon, il-icon-line
+
+This is used to generate an icon
+
 
 ## CSS Variables
 
