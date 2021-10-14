@@ -14,7 +14,7 @@ The breadcrumbs component contains only one content slot.
 
 ### Default slot
 
-The default slot contains the list of page breadcrumbs, represented by [il-breadcrumbs-page](Breadcrumb) components. They are ordered from least specific to most specific. The first item should be the site home page. The last item should be the current page.
+The default slot contains the list of page breadcrumbs, represented by [il-breadcrumbs-page](il-breadcrumbs-page) components. They are ordered from least specific to most specific. The first item should be the site home page. The last item should be the current page.
 
 ```html
 <il-breadcrumbs>
