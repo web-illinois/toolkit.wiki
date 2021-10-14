@@ -18,7 +18,7 @@
 
 ### Components reference
 
-* [il-accordion](Accordion)
+* [il-accordion](il-accordion)
 * [il-back-to-top](Back-to-top)
 * [il-breadcrumbs](Breadcrumbs)
 * [il-breadcrumbs-page](Breadcrumb)
