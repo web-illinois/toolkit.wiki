@@ -1,6 +1,6 @@
 # `<il-navigation>`
 
-The navigation component is used to create the main navigation menu for your site. It can contain a combination of [links](Navigation-link) and [navigation sections](Navigation-section).
+The navigation component is used to create the main navigation menu for your site. It can contain a combination of [il-nav-section](il-nav-section) groups and [il-nav-link](il-nav-link) items within the group.
 
 Example image (ver. 2.3, Oct. 5, 2021, [more styles are also available at Examples under Components:Navigation](https://cdn.brand.illinois.edu/toolkit/dev/examples/index.html))
 <br>
