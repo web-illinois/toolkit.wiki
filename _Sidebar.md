@@ -20,7 +20,7 @@
 
 * [il-accordion](il-accordion)
 * [il-back-to-top](il-back-to-top)
-* [il-breadcrumbs](Breadcrumbs)
+* [il-breadcrumbs](il-breadcrumbs)
 * [il-breadcrumbs-page](Breadcrumb)
 * [il-button](Button)
 * [il-clickable-card](Clickable-card)
