@@ -22,15 +22,15 @@ This sets the body information with a standard `<header>` and `<footer>`. The "i
 
 ### il-content-with-section-nav, il-section-nav, il-content
 
-This sets the tags to accommodate a section navigation. See [il-section-nav](Section-navigation) for more information. 
+This sets the tags to accommodate a section navigation. See [il-section-nav](il-section-nav) for more information. 
 
 ### il-accordion, il-accordion-multiple, il-details-solid, il-details-bordered
 
-These are special classes used in a div around a details / summary tag group. See [il-accordion](Accordion) for more information.
+These are special classes used in a div around a details / summary tag group. See [il-accordion](il-accordion) for more information.
 
 ### il-button
 
-This creates a button from a `<a>` or `<button>` tag. See [il-button](Button) for more information.
+This creates a button from a `<a>` or `<button>` tag. See [il-button](il-button) for more information.
 
 ### il-icon, il-icon-line
 
