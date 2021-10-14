@@ -30,7 +30,7 @@ If you want to use the production version of the toolkit, make sure you change t
 <il-header>
     <div slot="wordmark">
         <il-unit-wordmark>
-            <h1>College of Agricultural, Consumer & Environmental Sciences</h1>
+            <h1>Your College Name Goes Here</h1>
         </il-unit-wordmark>
     </div>
 
@@ -38,197 +38,38 @@ If you want to use the production version of the toolkit, make sure you change t
 
     <nav slot="links" class="il-links" aria-label="Top">
         <ul>
-            <li><a id="link-1" href="#">Apply</a></li>
-            <li><a href="#">Donate</a></li>
-            <li><a href="#">Contact</a></li>
+            <li><a id="link-1" href="#">Link 1</a></li>
+            <li><a href="#">Link 2</a></li>
+            <li><a href="#">Link 3</a></li>
         </ul>
     </nav>
 
     <il-nav slot="navigation">
         <il-nav-section>
-            <a href="https://www.google.com" slot="label">About</a>
+            <a href="https://www.google.com" slot="label">Menu 1</a>
             <ul class="il-subnav">
                 <li>
-                    <a href="https://www.google.com">Overview of ACES</a>
+                    <a href="https://www.google.com">Menu 1 Item 1</a>
                 </li>
                 <li>
-                    <a href="#">Programs of Study</a>
+                    <a href="#">Menu 1 Item 2</a>
                 </li>
                 <li>
-                    <a href="#">Diversity</a>
-                </li>
-                <li>
-                    <a href="#">Contact Us</a>
-                </li>
-                <li>
-                    <a href="#">Visit</a>
+                    <a href="#">Menu 1 Item 3</a>
                 </li>
             </ul>
         </il-nav-section>
         <il-nav-section>
-                <a href="#" slot="label">Academics</a>
+                <a href="#" slot="label">Menu 2</a>
                 <ul class="il-subnav">
                     <li>
-                        <a href="#">Programs of Study</a>
+                        <a href="#">Menu 2 Item 1</a>
                     </li>
                     <li>
-                        <a href="#">Future Students</a>
+                        <a href="#">Menu 2 Item 2</a>
                     </li>
                     <li>
-                        <a href="#">Admissions</a>
-                    </li>
-                    <li>
-                        <a href="#">Student Life</a>
-                    </li>
-                    <li>
-                        <a href="#">Current Students</a>
-                    </li>
-                    <li>
-                        <a href="#">Study Abroad</a>
-                    </li>
-                    <li>
-                        <a href="#">Career Services</a>
-                    </li>
-                    <li>
-                        <a href="#">Student Diversity and Inclusion</a>
-                    </li>
-                    <li>
-                        <a href="#">Contact Us</a>
-                    </li>
-                    <li>
-                        <a href="#">Staff</a>
-                    </li>
-                </ul>
-        </il-nav-section>
-        <il-nav-section>
-                <a href="#" slot="label">Research</a>
-                <ul class="il-subnav">
-                    <li>
-                        <a href="#">Research Areas</a>
-                    </li>
-                    <li>
-                        <a href="#">Research History</a>
-                    </li>
-                    <li>
-                        <a href="#">Facilities</a>
-                    </li>
-                    <li>
-                        <a href="#">Resources</a>
-                    </li>
-                    <li>
-                        <a href="#">Safety and Compliance</a>
-                    </li>
-                    <li>
-                        <a href="#">Civil Rights</a>
-                    </li>
-                    <li>
-                        <a href="#">Staff</a>
-                    </li>
-                </ul>
-        </il-nav-section>
-        <il-nav-section>
-                <a href="#" slot="label">Extension</a>
-                <ul class="il-subnav">
-                    <li>
-                        <a href="#">About</a>
-                    </li>
-                    <li>
-                        <a href="#">Staff</a>
-                    </li>
-                    <li>
-                        <a href="#">Programs</a>
-                    </li>
-                </ul>
-        </il-nav-section>
-        <il-nav-section>
-                <a href="#" slot="label">International</a>
-                <ul class="il-subnav">
-                    <li>
-                        <a href="#">About</a>
-                    </li>
-                    <li>
-                        <a href="#">International Engagements</a>
-                    </li>
-                    <li>
-                        <a href="#">Resources</a>
-                    </li>
-                    <li>
-                        <a href="#">Newsletter &amp; Publications</a>
-                    </li>
-                    <li>
-                        <a href="#">Study Abroad</a>
-                    </li>
-                    <li>
-                        <a href="#">Contact Us</a>
-                    </li>
-                    <li>
-                        <a href="#">Events</a>
-                    </li>
-                    <li>
-                        <a href="#">Staff</a>
-                    </li>
-                </ul>
-        </il-nav-section>
-        <il-nav-section>
-                <a href="#" slot="label">News</a>
-                <ul class="il-subnav">
-                    <li>
-                        <a href="#">Events</a>
-                    </li>
-                    <li>
-                        <a href="#">#askACES Podcast</a>
-                    </li>
-                    <li>
-                        <a href="#">Voices of ACES Blog</a>
-                    </li>
-                    <li>
-                        <a href="#">Subscribe</a>
-                    </li>
-                    <li>
-                        <a href="#">ACES Seminars</a>
-                    </li>
-                    <li>
-                        <a href="#">COVID-19</a>
-                    </li>
-                </ul>
-        </il-nav-section>
-        <il-nav-section>
-                <a href="#" slot="label">People</a>
-                <ul class="il-subnav">
-                    <li>
-                        <a href="#">College Leadership</a>
-                    </li>
-                    <li>
-                        <a href="#">Academic Department Heads</a>
-                    </li>
-                    <li>
-                        <a href="#">Academic Units</a>
-                    </li>
-                    <li>
-                        <a href="#">Administrative Units</a>
-                    </li>
-                </ul>
-        </il-nav-section>
-        <il-nav-section>
-                <a href="#" slot="label">Giving</a>
-                <ul class="il-subnav">
-                    <li>
-                        <a href="#">With ACES Priorities</a>
-                    </li>
-                    <li>
-                        <a href="#">Ways to Give</a>
-                    </li>
-                    <li>
-                        <a href="#">Give Now</a>
-                    </li>
-                    <li>
-                        <a href="#">Alumni Association</a>
-                    </li>
-                    <li>
-                        <a href="#">Student Committee</a>
-                    </li>
-                    <li>
-                        <a href="#">4-H Foundation</a>
+                        <a href="#">Menu 2 Item 3</a>
                     </li>
                 </ul>
         </il-nav-section>
@@ -244,12 +85,11 @@ If you want to use the production version of the toolkit, make sure you change t
  <il-footer>
 
   <div slot="contact" class="il-footer-contact uofi_address">
-    <p><a href="/" id="link-1">Animal Science</a></p>
-    <p>174 Bevier Hall, MC-000</p>
-    <p>905 S. Goodwin Ave</p>
+    <p><a href="/" id="link-1">Your Department Goes Here</a></p>
+    <p>Your Mailing Address Goes Here</p>
     <p>Urbana, IL 61801</p>
-    <p>217-333-3165</p>
-    <p>Email: <a href="mailto:ACES-ALEC@illinois.edu">ACES-ALEC@illinois.edu</a></p>
+    <p>217-333-yourphone</p>
+    <p>Email: <a href="mailto:someone@illinois.edu">youremailgoeshere@illinois.edu</a></p>
   </div>
 
   <div slot="social" class="il-footer-social">
@@ -263,9 +103,8 @@ If you want to use the production version of the toolkit, make sure you change t
   </div>
 
   <div slot="parent" class="il-footer-parent">
-    <p><a href="#">College of Agricultural, Consumer and Environmental Sciences</a></p>
-    <p><a href="#">Grainger College of Engineering</a></p>
-    <p><a href="#">College of Education</a></p>
+    <p><a href="#">Here's Another Organization</a></p>
+    <p><a href="#">And Another Organization</a></p>
   </div>
 
   <div class="il-footer-navigation">
@@ -273,18 +112,17 @@ If you want to use the production version of the toolkit, make sure you change t
       <nav aria-label="Campus Footer Links">
         <h2>Department Resources:</h2>
         <ul>
-          <li><a href="#">Faculty & Staff</a></li>
-          <li><a href="#">Undergraduate Studies</a></li>
-          <li><a href="#">Graduate Students</a></li>
-          <li><a href="#">Give to Department</a></li>
+          <li><a href="#">Your Faculty & Staff</a></li>
+          <li><a href="#">Your Undergraduate Studies</a></li>
+          <li><a href="#">Your Graduate Students</a></li>
         </ul>
       </nav>
       <nav aria-label="Campus Footer Links 2">
         <h2>College Resources</h2>
         <ul>
-          <li><a href="#">Contact ACES</a></li>
-          <li><a href="#">About the College</a></li>
-          <li><a href="#">Future Students</a></li>
+          <li><a href="#">Your Contact Info</a></li>
+          <li><a href="#">Your About Page</a></li>
+          <li><a href="#">Your Donation Page</a></li>
         </ul>
       </nav>
     </div>
