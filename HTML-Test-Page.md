@@ -32,8 +32,8 @@ To find sections you should particularly update for your site, look for ((things
 <il-header>
     <div slot="wordmark">
         <il-unit-wordmark>
-           <p class="parent">((The Unit Your College Belongs To Goes Here))</p>
-            <h1>((Your College Name Goes Here))</h1>
+           <p class="parent">((The parent Unit or College your unit belongs to goes here))</p>
+            <h1>((Your Site Name Goes Here))</h1>
         </il-unit-wordmark>
     </div>
 
