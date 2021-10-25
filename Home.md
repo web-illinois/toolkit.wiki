@@ -11,7 +11,7 @@ The sidebar to the right has a list of components and how to use them. The sideb
 
 ### 10/25/2021
 
-Version 2.3 (2.3.1) is up and running, and major version 2 has been upgraded to 2.3.1. Fixes:
+Version 2.3 (2.3.1) is up and running, and major version 2 has been upgraded to 2.3.1. No new enhancements. Fixes:
 * Clickable cards, image feature, video feature -- has a default to ensure that all cards/features in a flex or grid will fill to the bottom and not be ragged, There is a CSS variable if it needs to change. 
 * Accordion -- If there are <detail> tags that aren't direct siblings of each other, it will still respect the ".il-accordion" class and will collapse correctly (example: `<div class="il-accordion"><div><details>...</details></div><div><details>...</details></div></div>`)
 * Accordion -- if there are nested accordions, the chevron indicator will display correctly. 
