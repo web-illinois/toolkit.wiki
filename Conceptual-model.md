@@ -12,7 +12,7 @@ The main benefits of a conceptual model derive from creating meaningful labels a
 ### toolkit object properties
 * `attribute`: name and options for possible values
 * `slot`: slot name in a custom element and the child elements that can specify that slot
-* `class`: CSS class name and what its effects (behavior or styling)
+* `auxiliary class`: CSS class name and what its effects (behavior or styling)
 
 ### Notes
 
@@ -82,11 +82,11 @@ Add behavior to a contain element such that its `details` children can be toggle
 </div>
 ```
 
-Classes that change the behavior of `il-accordian`:
+Auxiliary classes that change the behavior of `il-accordian`:
 * `il‑accordion_multiple` (default): Multiple `details` elements can be opened at once
 * `il‑accordion`: Only one `details` element can be open at a time
 
-Classes that change the styling of `il-accordian`:
+Auxiliary classes that change the styling of `il-accordian`:
 * `il-details-solid` (default): No border around the summary (and details/summary when open)
 * `il-details-bordered`: Adds border around the summary (and details/summary when open)
 
