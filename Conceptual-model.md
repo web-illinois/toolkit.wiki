@@ -49,12 +49,13 @@ What are the aspects of a content model?
 #### Proposed syntax for describing content models (subset of DTD content models)
 ```
 (x)             only one x element
-(x)*            0 or more x
-(x)+            1 or more x
-(x)?            0 or 1 x
+(x)*            0 or more x elements
+(x)+            1 or more x elements
+(x)?            0 or 1 x elements
 (x, y, z)       1 x, followed by 1 y, followed by 1 z element
+(x | y)         1 x or 1 y element, but not both
+
 (x, y, z)*      0 or more sequences of x, y and z elements
-(x | y)         x or y but not both
 (x | y)+        any sequence of x and y elements
 (x+, y?, z*)    1 or more x followed by 0 or 1 y, followed by 0 or more z elements
 ```
