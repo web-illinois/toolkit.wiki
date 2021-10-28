@@ -83,7 +83,7 @@ Classes that change the behavior of `il-accordian`:
 * `il‑accordion`: Only one `details` element can be open at a time
 
 Classes that change the styling of `il-accordian`:
-* `il-details-solid`: No border around the summary and details/summary (when open)
+* `il-details-solid` (default): No border around the summary and details/summary (when open)
 * `il-details-bordered`: Adds border around the summary and details/summary (when open)
 
 #### `<il-breadcrumbs>`
