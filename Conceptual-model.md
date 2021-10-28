@@ -64,4 +64,13 @@ What are the aspects of a content model?
 * Object type: `class for container element`
 * Suggested container element: `div`
 * Content model: `(details)+`
-* Reference: [<details>: The Details disclosure element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/details)
+* Reference: [`<details>` disclosure element (MDN)](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/details)
+* Example:
+```
+<div class="il-accordion">
+  <details open="">
+    <summary> Choose a Program and Specialization (this starts open) </summary>
+      <p>While an applicant may apply to several programs, applying to several specializations within the same program is not recommended.</p>
+  </details>
+</div>
+```
