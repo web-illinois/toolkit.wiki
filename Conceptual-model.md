@@ -82,6 +82,7 @@ Provides a breadcrumbs trail (list of links) that shows the position of the curr
 
 * Object type: `custom element`
 * Content model: `(il-breadcrumbs-page)+`
+* Reference: [il-breadcrumbs-page](il-breadcrumbs-page)
 * Attributes: `title` (optional)
 * Example:
 ```
