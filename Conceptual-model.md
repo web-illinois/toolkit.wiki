@@ -30,6 +30,7 @@ For all objects:
 * What attribute options are there? For each attribute:
   * Is it required or not?
   * Is there a set of values to choose from, and if so, what does each one mean or do?
+  * Does the attribute have a default value?
   * Or can the value be any text string, e.g., some sort of label?
 
 This should included delineation of required and optional content or attributes.
