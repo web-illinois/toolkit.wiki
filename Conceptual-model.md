@@ -59,7 +59,7 @@ What are the aspects of a content model?
 
 ### Examples
 
-#### il-accordian
+#### class="il-accordian"
 
 * Object type: `class for container element`
 * Suggested container element: `div`
@@ -73,4 +73,21 @@ What are the aspects of a content model?
       <p>While an applicant may apply to several programs, applying to several specializations within the same program is not recommended.</p>
   </details>
 </div>
+```
+
+#### <il-breadcrumbs>
+
+Provides a breadcrumbs trail (list of links) that shows the position of the current page within the site and lets the visitor navigate up the page hierarchy.
+
+* Object type: `custom element`
+* Content model: `(il-breadcrumbs-page)+`
+* Attributes: `title` (optional)
+* Example:
+```
+<il-breadcrumbs>
+  <il-breadcrumbs-page home href="/" />
+  <il-breadcrumbs-page href="/academics">Academics</il-breadcrumb>
+  <il-breadcrumbs-page href="/academics/graduate">Graduate programs</il-breadcrumbs>
+  <il-breadcrumbs-page current>Degree programs</il-breadcrumbs>
+</il-breadcrumbs>
 ```
