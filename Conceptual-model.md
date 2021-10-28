@@ -23,7 +23,7 @@ For custom elements and container classes, the main question that should be answ
 
 For custom elements:
 
-* Within the element's contents, are there `named slots`, and if so, what are their purposes?
+* Within the element's contents, are there `named slots`, and if so, what is the purpose of each?
 
 For all objects:
 
