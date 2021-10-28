@@ -67,7 +67,7 @@ What are the aspects of a content model?
 
 ### Examples
 
-#### `class="il-accordian"`
+#### `class="il-accordion"`
 
 Add behavior to a contain element such that its `details` children can be toggled `open` or closed in specific ways.
 
@@ -86,11 +86,11 @@ Add behavior to a contain element such that its `details` children can be toggle
 </div>
 ```
 
-Auxiliary classes that change the behavior of `il-accordian`:
+Auxiliary classes that change the behavior of `il-accordion`:
 * `il‑accordion_multiple` (default): Multiple `details` elements can be opened at once
 * `il‑accordion`: Only one `details` element can be open at a time
 
-Auxiliary classes that change the styling of `il-accordian`:
+Auxiliary classes that change the styling of `il-accordion`:
 * `il-details-solid` (default): No border around the summary (and details/summary when open)
 * `il-details-bordered`: Adds border around the summary (and details/summary when open)
 
