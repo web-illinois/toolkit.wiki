@@ -88,8 +88,8 @@ Provides a breadcrumbs trail (list of links) that shows the position of the curr
 ```
 <il-breadcrumbs>
   <il-breadcrumbs-page home href="/" />
-  <il-breadcrumbs-page href="/academics">Academics</il-breadcrumb>
-  <il-breadcrumbs-page href="/academics/graduate">Graduate programs</il-breadcrumbs>
-  <il-breadcrumbs-page current>Degree programs</il-breadcrumbs>
+  <il-breadcrumbs-page href="/academics">Academics</il-breadcrumbs-page>
+  <il-breadcrumbs-page href="/academics/graduate">Graduate programs</il-breadcrumbs-page>
+  <il-breadcrumbs-page current>Degree programs</il-breadcrumbs-page>
 </il-breadcrumbs>
 ```
