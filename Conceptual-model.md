@@ -37,7 +37,7 @@ For all objects:
 * What CSS class options are there?
   * Is there a default for each option?
 
-This should included delineation of required and optional content or attributes.
+#### Content model
 
 To answer the first question, the 'content model' should be specified, either in English or, preferably using some specialized notation system.
 
