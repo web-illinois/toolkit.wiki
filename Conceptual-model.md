@@ -15,14 +15,23 @@ The main benefits of a conceptual model derive from creating meaningful labels a
 
 ### Notes
 
-For custom elements and container classes, the two main questions that should be answered are:
+#### Main questions to be answered
 
-1. What can I put inside of this element or container?
-1. What attribute options are there?
+For custom elements and container classes, the main question that should be answered is:
+
+* What can I put inside of this element or container? (Content model)
+
+For custom elements:
+
+* Within the element's contents, are there `named slots`, and if so, what are their purposes?
+
+For all objects:
+
+* What attribute options are there?
 
 This should included delineation of required and optional content or attributes.
 
-To answer the first question, the 'content model' should be specified, either in English or via some specialized notation system.
+To answer the first question, the 'content model' should be specified, either in English or, preferably using some specialized notation system.
 
 What are the aspects of a content model?
 
