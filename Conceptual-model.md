@@ -15,7 +15,7 @@ The main benefits of a conceptual model derive from creating meaningful labels a
 
 ### Notes
 
-#### Main questions to be answered
+#### Main questions to be answered in documentation for toolkit objects
 
 For custom elements and container classes, the main question that should be answered is:
 
@@ -28,6 +28,9 @@ For custom elements:
 For all objects:
 
 * What attribute options are there?
+  * Required or not?
+  * Is there a set of values to choose from? and if so, what does each one do?
+  * Or can the value be any text string, e.g., some sort of label?
 
 This should included delineation of required and optional content or attributes.
 
