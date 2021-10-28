@@ -34,6 +34,9 @@ For all objects:
   * Does the attribute have a default value?
   * Or can the value be any text string, e.g., some sort of label?
 
+* What CSS class options are there?
+  * Is there a default for each option?
+
 This should included delineation of required and optional content or attributes.
 
 To answer the first question, the 'content model' should be specified, either in English or, preferably using some specialized notation system.
