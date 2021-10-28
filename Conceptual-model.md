@@ -11,7 +11,7 @@ The main benefits of a conceptual model derive from creating meaningful labels a
 
 ### toolkit object properties
 * `attribute`: name and options for possible values
-* `slot`: slot name and the accepted elements that can specify that (named) slot in a custom element
+* `slot`: slot name in a custom element and the child elements that can specify that slot
 * `class`: CSS class name and what its effects (behavior or styling)
 
 ### Notes
