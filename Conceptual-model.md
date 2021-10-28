@@ -52,3 +52,15 @@ What are the aspects of a content model?
 (x | y)         x or y but not both
 (x+, y?, z*)    1 or more x followed by 0 or 1 y, followed by 0 or more z elements
 ```
+
+#### Describing HTML elements
+
+* Link to the MDN website
+
+### Examples
+
+#### il-accordian
+
+* Object type: `class for container element`
+* Suggested container element: `div`
+* Content model: `([details](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/details))+`
