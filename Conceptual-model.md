@@ -63,4 +63,5 @@ What are the aspects of a content model?
 
 * Object type: `class for container element`
 * Suggested container element: `div`
-* Content model: `([details](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/details))+`
+* Content model: `(details)+`
+* Reference: [<details>: The Details disclosure element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/details)
