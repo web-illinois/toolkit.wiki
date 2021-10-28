@@ -5,9 +5,9 @@ The purpose of a conceptual model is to describe all of the objects and actions 
 The main benefits of a conceptual model derive from creating meaningful labels and terminology that are easily understood by the target audience and used consistently throughout the system.
 
 ### toolkit objects
-* `custom element`
-* `class for container element`
-* `class for standalone element`
+* `custom element`: needs a content model
+* `class for container element`: main class; needs a content model
+* `class for standalone HTML element`: main class; content model defined by HTML spec
 
 ### toolkit object properties
 * `attribute`: name and options for possible values
