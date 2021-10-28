@@ -52,6 +52,7 @@ What are the aspects of a content model?
 (x)*            0 or more x elements
 (x)+            1 or more x elements
 (x)?            0 or 1 x elements
+
 (x, y, z)       1 x, followed by 1 y, followed by 1 z element
 (x | y)         1 x or 1 y element, but not both
 
