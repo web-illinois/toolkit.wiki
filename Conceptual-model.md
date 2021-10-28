@@ -44,7 +44,7 @@ To answer the first question, the 'content model' should be specified, either in
 What are the aspects of a content model?
 
 * Is there a required order for child elements and their descendants or can the order be random?
-* The term 'slot' should only be used when an element in the content model of a custom element is required to have a 'slot' attribute with a particular value (i.e., the element specifies a 'named slot').
+* The term 'slot' should only be used when an element in the content model of a custom element is required to have a 'slot' attribute with a particular value (i.e., the custom element may contain one or more 'named slots').
 
 #### Proposed syntax for describing content models (subset of DTD content models)
 ```
