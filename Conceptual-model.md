@@ -1,0 +1,41 @@
+### Overview
+
+The purpose of a conceptual model is to describe all of the objects, actions and their relationships within a system.
+
+The main benefits of a conceptual model derive from creating meaningful labels and terminology that are easily understood by the target audience and used consistently throughout the system.
+
+### toolkit objects
+* `custom element`
+* `class for container element`
+* `class for standalone element`
+
+### toolkit object properties
+* `attribute`
+* `slot name`
+
+### Notes
+
+For custom elements and container classes, the two main questions that should be answered are:
+
+1. What can I put inside of this element or container?
+1. What attribute options are there?
+
+This should included delineation of required and optional content or attributes.
+
+To answer the first question, the 'content model' should be specified, either in English or via some specialized notation system.
+
+What are the aspects of a content model?
+
+* Is there a required order for child elements and their descendants or can the order be random?
+* The term 'slot' should only be used when an element in the content model of a custom element is required to have a 'slot' attribute with a particular value (i.e., the element specifies a 'named slot').
+
+### Proposed syntax for describing content models
+```
+(x)             only one x element
+(x)*            0 or more x
+(x)+            1 or more x
+(x)?            0 or 1 x
+(x, y, z)       1 x, followed by 1 y, followed by 1 z element
+(x | y)         x or y but not both
+(x+, y?, z*)    1 or more x followed by 0 or 1 y, followed by 0 or more z elements
+```
