@@ -7,6 +7,7 @@
 * Icons
 * [Data Attributes](Data-attributes)
 * Web components
+* [Conceptual Model](Conceptual-model) (draft)
 
 ### Usage
 
