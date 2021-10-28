@@ -1,6 +1,6 @@
 ### Overview
 
-The purpose of a conceptual model is to describe all of the objects, actions and their relationships within a system.
+The purpose of a conceptual model is to describe all of the objects and actions within a system, as well as all pertinent relationships among them that users need to know about.
 
 The main benefits of a conceptual model derive from creating meaningful labels and terminology that are easily understood by the target audience and used consistently throughout the system.
 
@@ -38,7 +38,7 @@ What are the aspects of a content model?
 * Is there a required order for child elements and their descendants or can the order be random?
 * The term 'slot' should only be used when an element in the content model of a custom element is required to have a 'slot' attribute with a particular value (i.e., the element specifies a 'named slot').
 
-### Proposed syntax for describing content models
+#### Proposed syntax for describing content models (subset of DTD content models)
 ```
 (x)             only one x element
 (x)*            0 or more x
