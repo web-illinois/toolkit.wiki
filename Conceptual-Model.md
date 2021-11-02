@@ -1,8 +1,8 @@
 ## Overview
 
-The goal of a conceptual model is to provide precise descriptions and labels for all of the objects, actions and relationships (i.e. the concepts that users need to understand) within a software system.
+The goal of a conceptual model is to provide labels and descriptions for all of the objects, actions and relationships in a software system. Stated differently, the goal is to explain all of the concepts that users need to understand in order to use the system.
 
-The main benefits of a conceptual model derive from creating meaningful labels and terminology that are easily understood by the target audience and used consistently throughout the system.
+The benefits of having a coherent conceptual model derive from consistent and meaningful labeling and terminology, which results in users being able to easily understand how the system works, and how to make use of it.
 
 ## toolkit objects
 
