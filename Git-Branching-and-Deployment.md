@@ -22,13 +22,3 @@ When you are done working on code that is planned to go to the next release, mer
 ## Building the Release Branch for Beta Testing
 
 When you are ready for beta testing, first make sure all the code has been pushed to the develop branch. Deploy to the release branch. Mark the code in the release branch with a "vx.y.z-beta0" release with the same tag name. Use the format from [the Semantic Versioning specification](https://semver.org/). This will deploy the code matching the release on the AWS server. Do not reuse release names or tag names. Make a note in the wiki saying the new pre-release is done. 
-
-## Production
-
-When you are ready to deploy to production, create a pull request from the release branch to main. Then, mark the code in the main branch with a "vx.y.z" release with the same tag name. This will deploy the code matching the release on the AWS server, and it will also overwrite the major and minor version. Do not reuse release names or tag names.
-
-Once you have done this, 
-* Merge the release branch back to develop. 
-* Delete the release branch. 
-* Make a note in the wiki saying the new release is done. 
-* Create codepens from the develop to the new release if you are updating a major or minor release. 
