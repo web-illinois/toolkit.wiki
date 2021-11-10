@@ -59,6 +59,15 @@ Each of these is described in different ways, and some only apply to certain too
   * Is there a set of values to choose from, and if so, what is the effect of each one?
   * Or can the value be any text string, e.g., some sort of label?
 
+## Content description
+
+
+| Type | Allowed | Notes |
+| --- | --- | --- |
+| Custom elements | None | |
+| HTML    | Any block-level HTML | See recommended patterns |
+| Slotted content | `header`     | Placed on a single HTML heading element, e.g. `h3` |
+
 ## Content model
 
 When the content model for a `custom element` or a `CSS class for container element` is straightforward with well-defined constraints, it should be described precisely, either in English or using a specialized notation system, or both.
