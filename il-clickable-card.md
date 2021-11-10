@@ -16,6 +16,12 @@ Example image (Oct. 5, 2021, v. 2.3, [more styles are also available at Clickabl
 
 ### Content
 
+| Type | Allowed | Notes |
+| :--- | :--- | :--- |
+| Custom elements | None | |
+| HTML    | Any block-level HTML | See 'Suggested Patterns' |
+| Slotted content | `header`     | Placed on a single HTML heading element.<br>Example: `<h3 slot="header">text</h3>` |
+
 Any block-level HTML is allowed in between this tag. 
 
 ### Recommended Patterns
