@@ -19,31 +19,32 @@ Example image (Oct. 5, 2021, v. 2.3, [more styles are also available at Clickabl
 | Type | Allowed | Notes |
 | :--- | :--- | :--- |
 | Custom elements | None | |
-| HTML    | Any block-level HTML | See 'Recommended Patterns' |
+| HTML    | Any block-level HTML | See '[Recommended Patterns](il-clickable-card#recommended-patterns)' |
 | Slotted content | `header`     | Placed on a single HTML heading element.<br>Example: `<h3 slot="header">text</h3>` |
 
-Any block-level HTML is allowed in between this tag. 
+### Attributes
+
+Name | Value | Default | Required | Description
+:---- | :----- | :------- | :-------- | :-----------
+src | relative or absolute path | none | Yes | The image source. Can be a relative or absolute path. 
+href | relative or absolute path | none | Yes | The link target URL. Can be a relative or absolute path. 
+background | `white` <br> `blue`  | `white` | No | The background of the are where the text is. Blue is a blue background with white text, white is a white background with orange and near-black text. 
+width | any (see description) | none | No | The width of the card. This is in standard CSS size notation (pixels, percentage, em, rem, vh, vw). If this is omitted, it will be the full width of the containing item.
+alt | any | none | No | Alternate text for the image. Under most circumstances, this can be left blank. 
 
 ### Recommended Patterns
 
 ```html
 <il-clickable-card src="/toolkit/dev/examples/_assets/images/hero-bg.jpg" href="https://www.example.com">
    <h3 slot="header">Student Life</h3>
-   <p>Animal sciences students extend their learning and career networks beyond the classroom through internships, judging teams, student organizations, undergraduate research projects with our faculty, as well as short- and long-term study abroad opportunities <strong>all over the world</strong>. </p>
+   <p>Animal sciences students extend their learning and career networks beyond the classroom through internships, judging teams, 
+student organizations, undergraduate research projects with our faculty, as well as short- and long-term 
+study abroad opportunities <strong>all over the world</strong>. </p>
 </il-clickable-card>
 ```
 
 This HTML should start with a heading tag (h2, h3, h4, etc.) placed in the 'header' slot, and then add paragraph, links, etc. below this header. 
 
-## Attributes
-
-Name | Type | Default | Description
----- | ---- | ------- | -----------
-src | string | none (required) | The image src. Can be a relative or absolute path. 
-href | string | none (required) | The link href. Can be a relative or absolute path. 
-background | _white_ <br> _blue_  | _white_ | The background of the are where the text is. Blue is a blue background with white text, white is a white background with orange and near-black text. 
-width | string | none | The width of the card. This is in standard CSS size notation (pixels, percentage, em, rem, vh, vw). If this is omitted, it will be the full width of the containing item.
-alt | string | none | Alternate text for the image. Under most circumstances, this can be left blank. 
 
 ## CSS Variables
 
