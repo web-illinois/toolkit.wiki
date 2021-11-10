@@ -12,7 +12,7 @@ Example image (Oct. 5, 2021, v. 2.3, [more styles are also available at Clickabl
 <br>
 <img src="https://raw.githubusercontent.com/web-illinois/toolkit/main/documentation-images/components-reference/il-clickable-card.png" alt="Image followed by headline and text within a clickable card enclosure" width=400px>
 
-## Instructions / Usage
+## Instructions
 
 ### Content
 
@@ -38,20 +38,21 @@ alt | any | none | No | Alternate text for the image. Under most circumstances, 
 <il-clickable-card src="/toolkit/dev/examples/_assets/images/hero-bg.jpg" href="https://www.example.com">
    <h3 slot="header">Student Life</h3>
    <p>Animal sciences students extend their learning and career networks beyond the classroom through internships, judging teams, 
-student organizations, undergraduate research projects with our faculty, as well as short- and long-term 
-study abroad opportunities <strong>all over the world</strong>. </p>
+      student organizations, undergraduate research projects with our faculty, as well as short- and long-term 
+      study abroad opportunities <strong>all over the world</strong>. </p>
 </il-clickable-card>
 ```
 
 This HTML should start with a heading tag (h2, h3, h4, etc.) placed in the 'header' slot, and then add paragraph, links, etc. below this header. 
+
+### Notes
+
+* The `<il-clickable-card>` wraps the content inside it in an `<article>` tag. 
+* If the `header` slot attribute is not used, there will be an invisible link added to add the clickable card to the tab order. The link text will be the alt text of the image if it is supplied, or 'Clickable Card' if it is not supplied. 
+
 
 
 ## CSS Variables
 
 --il-clickable-card-image-filter: This allows you to add a hover / focus filter on the image. See https://developer.mozilla.org/en-US/docs/Web/CSS/filter for possible filters. 
 
-## Notes and Usage
-
-This should be placed inside an .il-formatted tag. This wraps the card in an `<article>` tag. 
-
-If the "header" slot is not filled out, there will be an invisible link added to allow screen readers to access this and to give it a tab stop. The link will be the alt text of the component. 
