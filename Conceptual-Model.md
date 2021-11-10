@@ -62,7 +62,7 @@ Each of these is described in different ways, and some only apply to certain too
 ## Content description
 
 | Type | Allowed | Notes |
-| --- | --- | --- |
+| :--- | :--- | :--- |
 | Custom elements | None | |
 | HTML    | Any block-level HTML | See 'Suggested Patterns' |
 | Slotted content | `header`     | Placed on a single HTML heading element.<br>Example: `<h3 slot="header">text</h3>` |
