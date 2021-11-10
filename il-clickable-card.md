@@ -1,6 +1,10 @@
 # `<il-clickable-card>`
 
-Groups an image, link, and text into a nice looking accessible card. The image will be on top, and the text underneath. The entire component will act as a link.  
+## Overview
+
+Groups an image, link, and text into a nice looking accessible card. The image will be on top, and the text underneath. The entire component will act as a link.
+
+(TBD: custom element vs. data attribute vs. custom class; when do you want to use this; what version did this get introduced; is this depreciated?)
 
 Dev Codepen: https://codepen.io/il-toolkit/pen/XWgBzzX
 
@@ -8,16 +12,13 @@ Example image (Oct. 5, 2021, v. 2.3, [more styles are also available at Clickabl
 <br>
 <img src="https://raw.githubusercontent.com/web-illinois/toolkit/main/documentation-images/components-reference/il-clickable-card.png" alt="Image followed by headline and text within a clickable card enclosure" width=400px>
 
+## Instructions / Usage
 
-## Slots
+### Content
 
-### Header
+Any block-level HTML is allowed in between this tag. 
 
-The header slot contains the text that would be spoken as part of the link. It should be the heading area and should be a heading tag. 
-
-### Default slot
-
-The default slot contains HTML that will be displayed under the heading. You can add HTML of your choice here. Do not include additional anchor tags, as that is confusing. 
+### Recommended Patterns
 
 ```html
 <il-clickable-card src="/toolkit/dev/examples/_assets/images/hero-bg.jpg" href="https://www.example.com">
@@ -25,6 +26,8 @@ The default slot contains HTML that will be displayed under the heading. You can
    <p>Animal sciences students extend their learning and career networks beyond the classroom through internships, judging teams, student organizations, undergraduate research projects with our faculty, as well as short- and long-term study abroad opportunities <strong>all over the world</strong>. </p>
 </il-clickable-card>
 ```
+
+This HTML should start with a heading tag (h2, h3, h4, etc.) placed in the 'header' slot, and then add paragraph, links, etc. below this header. 
 
 ## Attributes
 
