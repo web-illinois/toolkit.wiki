@@ -2,11 +2,13 @@
 
 ## Overview
 
-Groups an image, link, and text into a nice looking accessible card. The image will be on top, and the text underneath. The entire component will act as a link.
+* **Description:** Groups an image, link, and text into a nice looking accessible card. The image will be on top, and the text underneath. The entire component will act as a link.
+* **Type:** Custom Element
+* **Introduced in:** v2.3.0; 9/29/2021
+* **Deprecated?:** No
+* **Dev Codepen:** https://codepen.io/il-toolkit/pen/XWgBzzX
+* **Examples of all variations:** TBD 
 
-(TBD: custom element vs. data attribute vs. custom class; when do you want to use this; what version did this get introduced; is this depreciated?)
-
-Dev Codepen: https://codepen.io/il-toolkit/pen/XWgBzzX
 
 Example image (Oct. 5, 2021, v. 2.3, [more styles are also available at Clickable Card Details](https://cdn.brand.illinois.edu/toolkit/dev/examples/components/clickable-card/default/index.html))
 <br>
@@ -45,14 +47,14 @@ alt | any | none | No | Alternate text for the image. Under most circumstances, 
 
 This HTML should start with a heading tag (h2, h3, h4, etc.) placed in the 'header' slot, and then add paragraph, links, etc. below this header. 
 
+### CSS Variables
+
+--il-clickable-card-image-filter: This allows you to add a hover / focus filter on the image. See https://developer.mozilla.org/en-US/docs/Web/CSS/filter for possible filters. 
+
 ### Notes
 
 * The `<il-clickable-card>` wraps the content inside it in an `<article>` tag. 
 * If the `header` slot attribute is not used, there will be an invisible link added to add the clickable card to the tab order. The link text will be the alt text of the image if it is supplied, or 'Clickable Card' if it is not supplied. 
 
 
-
-## CSS Variables
-
---il-clickable-card-image-filter: This allows you to add a hover / focus filter on the image. See https://developer.mozilla.org/en-US/docs/Web/CSS/filter for possible filters. 
 
