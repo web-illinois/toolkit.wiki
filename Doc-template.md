@@ -21,7 +21,7 @@ Example image (Oct. 5, 2021, v. 2.3, [more styles are also available at Clickabl
 | Type | Allowed | Notes |
 | :--- | :--- | :--- |
 | Custom elements | None | |
-| HTML    | Any block-level HTML | See '[Recommended Patterns](il-clickable-card#recommended-patterns)' |
+| HTML    | Any block-level HTML | See '[Recommended Patterns](#recommended-patterns)' |
 | Slotted content | `header`     | Placed on a single HTML heading element.<br>Example: `<h3 slot="header">text</h3>` |
 
 ### Attributes
