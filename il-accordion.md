@@ -19,7 +19,7 @@ Example image (Oct. 5, 2021, ver. 2.3, [more styles are also available at Accord
 
 | Type | Allowed | Notes |
 | :--- | :--- | :--- |
-| Custom elements | See `[CSS Variables](#css-variables)` | |
+| Custom elements |  | See `[CSS Variables](#css-variables)`|
 | HTML    | `details` | See '[Recommended Patterns](#recommended-patterns)' |
 | Slotted content | NA     | No content needs to be placed in a tag marked 'slot' |
 
