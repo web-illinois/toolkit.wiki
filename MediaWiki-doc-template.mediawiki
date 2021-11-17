@@ -1,15 +1,15 @@
-= il-clickable-card =
+= <nowiki><il-clickable-card></nowiki> =
 
 __TOC__
 
 == Overview ==
 
-* **Description:** Groups an image, link, and text into a nice looking accessible card. The image will be on top, and the text underneath. The entire component will act as a link.
-* **Type:** Custom Element
-* **Introduced in:** v2.3.0; 9/29/2021
-* **Deprecated?:** No
-* **Dev Codepen:** https://codepen.io/il-toolkit/pen/XWgBzzX
-* **Examples of all variations:** TBD 
+* '''Description:''' Groups an image, link, and text into a nice looking accessible card. The image will be on top, and the text underneath. The entire component will act as a link.
+* '''Type:''' Custom Element
+* '''Introduced in:''' v2.3.0; 9/29/2021
+* '''Deprecated?:''' No
+* '''Dev Codepen:''' https://codepen.io/il-toolkit/pen/XWgBzzX
+* '''Examples of all variations:''' TBD 
 
 == Image ==
 Example image (Oct. 5, 2021, v. 2.3, [more styles are also available at Clickable Card Details](https://cdn.brand.illinois.edu/toolkit/dev/examples/components/clickable-card/default/index.html))
@@ -21,17 +21,15 @@ Example image (Oct. 5, 2021, v. 2.3, [more styles are also available at Clickabl
 === Content ===
 
 {| class="wikitable"
-! Type
-! Allowed
-! Notes
+! Type !! Allowed !! Notes
 |-
-| Custom elements
-| None
+| Custom elements 
+| None 
 |
 |-
-| HTML
-| Any block-level HTML
-| See '[Recommended Patterns](#recommended-patterns)'
+| HTML 
+| Any block-level HTML 
+| See [[#Recommended Patterns|Recommended Patterns]]
 |-
 | Slotted content
 | `header`
@@ -41,6 +39,15 @@ Example image (Oct. 5, 2021, v. 2.3, [more styles are also available at Clickabl
 
 
 === Attributes ===
+
+{| class="wikitable"
+! Type
+! Allowed
+! Notes
+|-
+|
+
+
 
 Name | Value | Default | Required | Description
 :---- | :----- | :------- | :-------- | :-----------
