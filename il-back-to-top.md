@@ -29,7 +29,7 @@ Example image (version 2.3, Oct. 5, 2021)
 Name | Value | Default | Required | Description
 :---- | :----- | :------- | :-------- | :-----------
 target | string | null | No | The ID of the element which represents the top of the page. If provided, the page will scroll to this element.
-alt | string | "Back to top" | ??? | The accessible text label of the button
+alt | string | "Back to top" | No | The accessible text label of the button
 
 
 ### Recommended Patterns
