@@ -28,18 +28,19 @@ Example image (version 2.3, Oct. 5, 2021)
 
 Name | Value | Default | Required | Description
 :---- | :----- | :------- | :-------- | :-----------
-
 target | string | null | ??? | The ID of the element which represents the top of the page. If provided, the page will scroll to this element.
 alt | string | "Back to top" | ??? | The accessible text label of the button
 
 
 ### Recommended Patterns
 
-((Are these three different variations, or do you need to use all three, or is one of these particularly recommended? Would you ever NOT use the alt text and target=top?))
-
+The standard use case:
 ```html
 <il-back-to-top />
+```
 
+Alternatives if you need to specify a particular location to jump to and/or need to explain the activity of an image
+```html
 <il-back-to-top target="top" />
 
 <il-back-to-top alt="Return to the top of the page" />
