@@ -35,17 +35,14 @@ width | any (see description) | none | No | The width of the card. This is in st
 alt | any | none | No | Alternate text for the image. Under most circumstances, this can be left blank. 
 
 ### Recommended Patterns
+This HTML should start with a heading tag (h2, h3, h4, etc.) placed in the 'header' slot, and then add paragraph, links, etc. below this header. Replace the items in ((double parentheses)) with your own content.
 
 ```html
-<il-clickable-card src="/toolkit/dev/examples/_assets/images/hero-bg.jpg" href="https://www.example.com">
-   <h3 slot="header">Student Life</h3>
-   <p>Animal sciences students extend their learning and career networks beyond the classroom through internships, judging teams, 
-      student organizations, undergraduate research projects with our faculty, as well as short- and long-term 
-      study abroad opportunities <strong>all over the world</strong>. </p>
+<il-clickable-card src="((path to your image here))" href="((click target URL here))">
+   <h3 slot="header">((Title here))</h3>
+   <p>((Card content here))</p>
 </il-clickable-card>
 ```
-
-This HTML should start with a heading tag (h2, h3, h4, etc.) placed in the 'header' slot, and then add paragraph, links, etc. below this header. 
 
 ### CSS Variables
 
