@@ -18,10 +18,10 @@ The default slot contains the list of page breadcrumbs, represented by [il-bread
 
 ```html
 <il-breadcrumbs>
-  <il-breadcrumbs-page home href="/" />
-  <il-breadcrumbs-page href="/academics">Academics</il-breadcrumb>
-  <il-breadcrumbs-page href="/academics/graduate">Graduate programs</il-breadcrumbs>
-  <il-breadcrumbs-page current>Degree programs</il-breadcrumbs>
+  <il-breadcrumbs-page home href="/" />Home</il-breadcrumbs-page>
+  <il-breadcrumbs-page href="/academics">Academics</il-breadcrumbs-page>
+  <il-breadcrumbs-page href="/academics/graduate">Graduate programs</il-breadcrumbs-page>
+  <il-breadcrumbs-page current>Degree programs</il-breadcrumbs-page>
 </il-breadcrumbs>
 ```
 
