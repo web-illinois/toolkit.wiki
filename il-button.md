@@ -1,9 +1,15 @@
 # ``<a class="il-button">``
+## Overview
 
-This is a class for anchors and buttons to be styled correctly. 
+- **Description:** il-button is a class that provides standardized styles for button elements. It is applied to the a tag or the button tag.
+- **Type:** CSS class
+- **Introduced in:** v2.3.0; 9/29/2021
+- **Depreciated:** No
+- **Dev Codepen:** https://codepen.io/il-toolkit/pen/poPMeGM 
 
+
+## Image
 Example image (ver. 2.3, Oct. 5, 2021):
-
 <img src="https://raw.githubusercontent.com/web-illinois/toolkit/main/documentation-images/components-reference/il-button.png" alt="Four buttons - blue, orange, blue outline, and orange outline" width=400px>
 
 Dev Codepen: https://codepen.io/il-toolkit/pen/poPMeGM
@@ -16,12 +22,29 @@ Being a class, there is only the single "slot"
 <a class="il-button" href="https://illinois.edu">View Our College</a>
 <button class="il-button" onclick="alert('form sent');>Send the Things</button>
 ```
+## Instructions
+### Content
+Type | Allowed | Notes
+---- | ------- | -----
+Custom Elements | None |
+HTML | a or button | See Recommended Patterns
+Slotted Content | none | Noting requires a "slot" tag
+### Attributes
 
-## Attributes
+Name | Type | Default | Required | Description
+---- | ---- | ------- | -------- | -----------
+class | _il&#8209;white&#8209;blue_ <br> _il&#8209;white&#8209;orange_ <br> _il&#8209;blue_ <br> _il&#8209;orange_ | _il&#8209;white&#8209;blue_ | No | The color of the button (white background with color text, or color background with white text)
+### Recommended Patterns
+Update the content in ((double parentheses)) for your particular links and text. 
 
-Name | Type | Default | Description
----- | ---- | ------- | -----------
-class | _il&#8209;white&#8209;blue_ <br> _il&#8209;white&#8209;orange_ <br> _il&#8209;blue_ <br> _il&#8209;orange_ | _il&#8209;white&#8209;blue_ | The color of the button (white background with color text, or color background with white text)
+For transforming a link into a button: 
+```html
+<a class="il-button" href="https://((your URL here))">((Your button text here))</a> 
+```
+For styling a button with an onClick event: 
+```html
+<button class="il-button" onclick="alert('form sent');>((Your button text here))</button> 
+```
 
 ## Notes and usage
 

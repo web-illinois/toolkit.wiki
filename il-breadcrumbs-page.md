@@ -1,3 +1,49 @@
 # `<il-breadcrumbs-page>`
 
-The breadcrumb component represents an item within the page breadcrumbs. It should not be used outside of the [il-breadcrumbs](il-breadcrumbs) element.
+## Overview
+- **Description:** An individual breadcrumb (among a collection of them) which shows the current position in the site and lets the visitor navigate up the page hierarchy. il-breadcrumbs is the containing unit, and individual pages are listed with il-breadcrumbs-page items.
+- **Type:** Custom Element
+- **Introduced in:** v2.3.0; 9/29/2021
+- **Depreciated:** No
+- **Dev Codepen:** https://codepen.io/il-toolkit/pen/BaRXRNM 
+
+
+### Image
+Example image (ver. 2.3, Oct. 5, 2021):
+
+![Four linked breadcrumbs separated by chevrons](https://raw.githubusercontent.com/web-illinois/toolkit/main/documentation-images/components-reference/il-breadcrumbs.png)
+
+## Instructions
+### Content
+Type | Allowed | Notes
+---- | ------- | -----
+Custom Elements | None | il-breadcrumbs-page items should only be used within an il-breadcrumbs container
+HTML | None | See Recommended Patterns
+Slotted Content | None | Nothing needs to be placed inside a ‘slot’ element 
+
+### Attributes
+Name | Value | Default | Required | Description
+---- | ----- | ------- | -------- | -----------
+href | Relative or Absolute Path | No Default | Yes | The location this particular breadcrumb is linked to
+title | Test string | No default | Yes | The text displayed to people viewing the breadcrumb (ideally, the page title) 
+current page | 'current' | No default | On one page | Use the word ‘current’ to indicate which page you are on (which should be the last of the string of breadcrumbs) 
+
+### Recommended Patterns
+Items within the list are ordered from least specific (the site home page) to most specific (the particular page you are on right now).  
+
+```html
+<il-breadcrumbs> 
+
+  <il-breadcrumbs-page home href="/" /> 
+
+  <il-breadcrumbs-page href="/academics">Academics</il-breadcrumb> 
+
+  <il-breadcrumbs-page href="/academics/graduate">Graduate programs</il-breadcrumbs> 
+
+  <il-breadcrumbs-page current>Degree programs</il-breadcrumbs> 
+
+</il-breadcrumbs> 
+```
+
+## Notes
+- This can be placed inside an .il-formatted tag but it does not have to. il-breadcrumbs creates a labelled nav tag so this is also not needed. 
