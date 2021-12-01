@@ -59,8 +59,6 @@ None
 
 ## Notes and Usage
 
-This can be placed inside or outside the il-formatted class. 
-
 This is automatically placed in a `<nav>` element to inform assistive technology that this is a navigation structure. 
 
 There are several helper classes that can be placed around this to ensure that information is padded correctly. 
