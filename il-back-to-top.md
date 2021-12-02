@@ -6,7 +6,7 @@
 * **Type:** Custom Element
 * **Introduced in:** v2.3.0; 9/29/2021
 * **Deprecated?:** No
-* **Dev Codepen:** NA ((is there one? I couldn't find one))
+* **Dev Codepen:** https://codepen.io/il-toolkit/pen/KKXpqrY
 * **Examples of all variations:** TBD 
 
 
