@@ -1,6 +1,6 @@
 # `<il-nav-link>`
 
-Navigation links are part of the [navigation component](il-navigation) that represent links to individual pages within the site.
+Navigation links are part of the [navigation component](il-nav) that represent links to individual pages within the site.
 
 Example image (ver. 2.3, Oct. 5, 2021, [more styles are also available at Examples under Components:Navigation Link](https://cdn.brand.illinois.edu/toolkit/dev/examples/index.html))
 <br>
