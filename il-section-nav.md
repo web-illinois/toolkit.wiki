@@ -1,6 +1,8 @@
 # `<il-section-nav>`
 
-The section navigation component is a sidebar that can be added for additional navigation (either sibling pages, or child pages). In a mobile view, it collapses to a dropdown. 
+The section navigation component provides extended navigation links for a section of a website, organized in a tree-like stucture. Compared to the main navigation, it provides more levels of navigation and more items at a glance, making it easier to browse the contents of a section of a website.
+
+The section navigation is meant to be placed in a sidebar next to the main page content. On smaller screens, it collapsed to a dropdown widget labeled "In This Section".
 
 Dev Codepen: https://codepen.io/il-toolkit/pen/QWveprz
 
@@ -8,11 +10,13 @@ Example image (ver. 2.3, Oct. 5, 2021, [more styles are also available at Exampl
 <br>
 <img src="https://raw.githubusercontent.com/web-illinois/toolkit/main/documentation-images/components-reference/il-section-nav.png" alt="A left-side navigation menu with multiple nested links below it" width=400px>
 
-## Slots
+## Usage
 
-### Default slot
+The section navigation contains one area for content. It should contain:
+* *A heading* that describes the content of the section, likely the title of the home page of the section. The heading should have the appropriate outline level (H2, H3, etc.) and may contain a link to a page.
+* *An unordered list of links* that represent the contents of the site section. There is no hard limit to the levels of nesting for this list, but display issues may occur when exceeding 4 or 5 levels.
 
-The default slot is used for site navigation. It should contain a properly nested heading (most likely h3 -- h2 is reserved for "In This Section") and a list of links. 
+### Example
 
 ```html
 <il-section-nav>
@@ -49,31 +53,25 @@ The default slot is used for site navigation. It should contain a properly neste
 </il-section-nav>
 ```
 
-## Attributes
+### Current page
 
-None
-
-## CSS Variables
-
-None
-
-## Notes and Usage
-
-This is automatically placed in a `<nav>` element to inform assistive technology that this is a navigation structure. 
-
-There are several helper classes that can be placed around this to ensure that information is padded correctly. 
+Use the `aria-current` attribute to denote the current page.
 
 ```html
-<div class="il-main il-content-with-section-nav section-nav-example">
-  <div class="il-section-nav">
-    <il-section-nav>
-...
-    </il-section-nav>
-  </div>
-  <main class="il-content il-formatted">
-...
-  </main>
-</div>
+<a href="http://example.com/about" aria-current="page">About Us</a>
 ```
 
-See https://cdn.brand.illinois.edu/toolkit/dev/examples/pages/aces-research-safety/index.html for more information. 
+### Layout
+
+Use the "section with sidebar" layout component to place a section navigation in a sidebar
+
+```html
+<il-section-with-sidebar>
+  <il-section-nav slot="sidebar">
+    <!-- Section navigation content would go here -->
+  </il-section-nav>
+  <!-- Main page content would go here -->
+</il-section-with-sidebar>
+```
+
+```
