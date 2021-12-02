@@ -29,7 +29,7 @@
 * [il-header](il-header)
 * [il-hero](il-hero)
 * [il-image-feature](il-image-feature)
-* [il-navigation](il-navigation)
+* [il-nav](il-nav)
 * [il-nav-link](il-nav-link)
 * [il-nav-section](il-nav-section)
 * [il-pagination](il-pagination)
