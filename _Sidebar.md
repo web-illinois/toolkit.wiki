@@ -17,13 +17,16 @@
 * Adding a footer
 * Adding a section navigation
 
+### CSS classes
+
+* [il-accordion](il-accordion)
+* [il-button](il-button)
+
 ### Components reference
 
-* [il-accordion](il-accordion) (CSS class)
 * [il-back-to-top](il-back-to-top)
 * [il-breadcrumbs](il-breadcrumbs)
 * [il-breadcrumbs-page](il-breadcrumbs-page)
-* [il-button](il-button) (CSS class)
 * [il-clickable-card](il-clickable-card)
 * [il-footer](il-footer)
 * [il-header](il-header)
