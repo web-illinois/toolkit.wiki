@@ -25,7 +25,7 @@ To use a specific patch-level version of the toolkit, specify the full version n
 
 ## Using the development version of the toolkit
 
-The development version contains upcoming and untested features which are not guaranteed to be included in future releases. **The devlopment version is not intended for use in production environments.**
+The development version contains upcoming and untested features which are not guaranteed to be included in future releases. **The development version is not intended for use in production environments.**
 
 To include the development version in your website, add the following lines to your page:
 
