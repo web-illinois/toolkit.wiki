@@ -11,7 +11,7 @@
 
 ### Usage
 
-* Getting started
+* [Getting started](Getting-started)
 * Creating a page
 * Adding a header
 * Adding a footer
