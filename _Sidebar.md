@@ -45,10 +45,3 @@
 * [Toolkit - includes paths](Toolkit)
 * [Recommended HTML Header](Recommended-HTML-Header)
 * [HTML Test Page](HTML-Test-Page)
-
-### Developers
-
-* Source code
-* Tests
-* [Toolkit style guide](Toolkit-style-guide)
-* [Deployment Checklist](Deployment-Checklist)
