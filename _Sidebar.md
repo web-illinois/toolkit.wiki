@@ -48,5 +48,4 @@
 * Source code
 * Tests
 * [Toolkit style guide](Toolkit-style-guide)
-* [Git Branching and Deployment](Git-Branching-and-Deployment)
 * [Deployment Checklist](Deployment-Checklist)
