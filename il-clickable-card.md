@@ -10,7 +10,7 @@
 * **Examples of all variations:** TBD 
 
 
-Example image (Dec. 8, 2021, v. 2.4, more styles are also available at [Clickable Card Details](https://cdn.toolkit.illinois.edu/2.4/examples/components/clickable-card/default/index.html))
+Example image (Dec. 8, 2021, v. 2.4, more styles are also available at [Clickable Card Details](https://cdn.toolkit.illinois.edu/2/examples/components/clickable-card/default/index.html))
 <br>
 <img src="https://raw.githubusercontent.com/web-illinois/toolkit/main/documentation-images/components-reference/il-clickable-card.png" alt="Image followed by headline and text within a clickable card enclosure" width=400px>
 
