@@ -10,7 +10,7 @@
 * **Examples of all variations:** TBD 
 
 
-Example image (version 2.3, Oct. 5, 2021)
+Example image (version 2.4, Dec. 8, 2021)
 
 ![The Back to Top arrow appears when you have scrolled down a page.](https://raw.githubusercontent.com/web-illinois/toolkit/main/documentation-images/components-reference/il-back-to-top.png)
 
