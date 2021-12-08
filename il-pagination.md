@@ -23,7 +23,7 @@ Slotted Content | None |
 ### Attributes
 
 Name | Type | Default | Required | Description
----- | ---- | ------- | -----------
+---- | ---- | ------- | ---------- | --------------
 page | number | 1 | Yes | The current page number
 pages | number | 1 | Yes | The total number of pages
 param | string | "page" | ??? | The URL paramater that represents the current page
