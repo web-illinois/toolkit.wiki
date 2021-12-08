@@ -9,7 +9,7 @@
 
 
 ### Image
-Example image (ver. 2.3, Oct. 5, 2021, [more styles are also available at Examples under Components:Footer](https://cdn.brand.illinois.edu/toolkit/dev/examples/index.html))
+Example image (ver. 2.4, Dec. 8, 2021, more styles are also available at [Examples under Components:Footer](https://cdn.brand.illinois.edu/toolkit/2.4/examples/index.html))
 <br>
 <img src="https://raw.githubusercontent.com/web-illinois/toolkit/main/documentation-images/components-reference/il-footer.png" alt="Footer region of website with address on left and customizable columns on right" width=400px>
 
