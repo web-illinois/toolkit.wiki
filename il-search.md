@@ -2,7 +2,7 @@
 
 This is a component within the header section
 
-Example image (ver. 2.3, Oct. 5, 2021)
+Example image (ver. 2.4, Dec. 8, 2021, more styles are available at [Examples under Components:Search](https://cdn.brand.illinois.edu/toolkit/2/examples/index.html))
 
 ![The search box and magnifying glass.](https://raw.githubusercontent.com/web-illinois/toolkit/main/documentation-images/components-reference/il-search.png)
 
