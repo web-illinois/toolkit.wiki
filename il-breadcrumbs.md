@@ -32,7 +32,7 @@ Slotted Content | None | Nothing needs to be placed inside a ‘slot’ element
 ### Attributes
 
 Name | Type | Default | Required | Description
----- | ---- | ------- | -----------
+---- | ---- | ------- | --------- | ------------ 
 title | string | "You are here" | Yes | The heading for the breadcrumbs section, provided for accessibility purposes.
 ### Recommended Patterns
 Items within the list are ordered from least specific (the site home page) to most specific (the particular page you are on right now). 
