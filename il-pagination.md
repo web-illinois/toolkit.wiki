@@ -8,7 +8,7 @@
 - **Dev Codepen:** https://codepen.io/il-toolkit/pen/LYLqrgQ 
 
 ### Image
-Example image (ver. 2.3, Oct. 5, 2021, [more styles are also available at Examples under Components:Pagination](https://cdn.brand.illinois.edu/toolkit/dev/examples/index.html))
+Example image (ver. 2.4, Dec. 8, 2021, more styles are also available at [Examples under Components:Pagination](https://cdn.brand.illinois.edu/toolkit/dev/examples/index.html))
 <br>
 <img src="https://raw.githubusercontent.com/web-illinois/toolkit/main/documentation-images/components-reference/il-pagination.png" alt="Two variations on pagers with numbers, first, and last buttons" width=400px>
 
