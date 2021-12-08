@@ -4,7 +4,7 @@ The Image Feature component adds a picture on one side and text with a backgroun
 
 Dev Codepen: https://codepen.io/il-toolkit/pen/PomJdrE
 
-Example image (ver. 2.4, Dec. 8, 2021, more styles are also available at [Examples under Components:Image Feature](https://cdn.brand.illinois.edu/toolkit/2.4/examples/index.html))
+Example image (ver. 2.4, Dec. 8, 2021, more styles are also available at [Examples under Components:Image Feature](https://cdn.brand.illinois.edu/toolkit/2/examples/index.html))
 <br>
 <img src="https://raw.githubusercontent.com/web-illinois/toolkit/main/documentation-images/components-reference/il-image-feature.png" alt="Large image beside a color block with text and buttons" width=400px>
 
