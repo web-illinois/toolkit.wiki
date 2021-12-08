@@ -9,7 +9,7 @@
 * **Dev Codepen:** https://codepen.io/il-toolkit/pen/MWmxJOg
 * **Examples of all variations:** TBD 
 
-Example image (Oct. 5, 2021, ver. 2.3, [more styles are also available at Accordion Details](https://cdn.brand.illinois.edu/toolkit/dev/examples/stylesheets/accordion/index.html))
+Example image (Dec. 8, 2021, ver. 2.4, [more styles are also available at Accordion Details](https://cdn.brand.illinois.edu/toolkit/2.4/examples/stylesheets/accordion/index.html))
 <br>
 <img src="https://raw.githubusercontent.com/web-illinois/toolkit/main/documentation-images/components-reference/il-accordion.png" alt="Solid accordion, all segments closed, top segment selected" width=400px>
 
