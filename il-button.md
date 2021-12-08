@@ -9,7 +9,7 @@
 
 
 ## Image
-Example image (ver. 2.4, Dec. 8, 2021) - more examples are available at [Buttons](https://cdn.toolkit.illinois.edu/2.4/examples/stylesheets/buttons/index.html):
+Example image (ver. 2.4, Dec. 8, 2021) - more examples are available at [Buttons](https://cdn.toolkit.illinois.edu/2/examples/stylesheets/buttons/index.html):
 <img src="https://raw.githubusercontent.com/web-illinois/toolkit/main/documentation-images/components-reference/il-button.png" alt="Four buttons - blue, orange, blue outline, and orange outline" width=400px>
 
 Dev Codepen: https://codepen.io/il-toolkit/pen/poPMeGM
