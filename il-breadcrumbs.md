@@ -8,7 +8,7 @@
 
 
 ### Image
-Example image (ver. 2.3, Oct. 5, 2021):
+Example image (ver. 2.4, Dec. 8, 2021), more examples are available at [Breadcrumbs](https://cdn.toolkit.illinois.edu/2.4/examples/components/breadcrumbs/index.html):
 
 ![Four linked breadcrumbs separated by chevrons](https://raw.githubusercontent.com/web-illinois/toolkit/main/documentation-images/components-reference/il-breadcrumbs.png)
 
