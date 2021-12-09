@@ -4,7 +4,8 @@
 - **Type:** Custom Element
 - **Introduced in:** v2.3.0; 9/29/2021
 - **Depreciated:** No
-- **Dev Codepen:** https://codepen.io/il-toolkit/pen/BaRXRNM
+- **Component Builder** (to see how it works with your own page links): https://builder.toolkit.illinois.edu/prod/breadcrumbs/index.html
+- **Dev Codepen** (to experiment with all the code): https://codepen.io/il-toolkit/pen/BaRXRNM
 
 
 ### Image
