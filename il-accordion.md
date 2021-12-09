@@ -6,7 +6,8 @@
 * **Type:** CSS class
 * **Introduced in:** v2.3.0; 9/29/2021
 * **Deprecated?:** No
-* **Dev Codepen:** https://codepen.io/il-toolkit/pen/MWmxJOg
+* **Component Builder**(to see how it works with your own content and images): https://builder.toolkit.illinois.edu/prod/accordion/index.html 
+* **Dev Codepen** (to experiment with the code) https://codepen.io/il-toolkit/pen/MWmxJOg
 * **Examples of all variations:** TBD 
 
 Example image (Dec. 8, 2021, ver. 2.4, [more styles are also available at Accordion Details](https://cdn.brand.illinois.edu/toolkit/2/examples/stylesheets/accordion/index.html))
