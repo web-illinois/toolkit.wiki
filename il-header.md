@@ -2,7 +2,8 @@
 
 The header component should be included at the top of every page on your website. It identifies the site, and can contain your site navigation, search form, and other important links.
 
-Dev Codepen: https://codepen.io/il-toolkit/pen/yLbzWJd
+* **Component Builder** (to create a header using your content): https://builder.toolkit.illinois.edu/prod/header/index.html
+* **Dev Codepen** (to experiment with all the code): https://codepen.io/il-toolkit/pen/yLbzWJd
 
 Example image (ver. 2.4, Dec. 8, 2021, more styles are also available at [Examples under Components:Header](https://cdn.brand.illinois.edu/toolkit/2/examples/index.html))
 <br>
