@@ -11,14 +11,14 @@ The sidebar to the right has a list of components and how to use them. The sideb
 
 ### 10/25/2021
 
-Version 2.4 (2.4.1) is up and running, and major version 2 has been upgraded to 2.4.1. Several new enhancements, which include: 
+Version 2.4 (2.4.1) is up and running, and major version 2 has been upgraded to 2.4.1. We do not speak of 2.4.0. Seriously, 2.4.0 died on arrival due to a faulty deploy script, so I did a hotfix and immediate upgrade to 2.4.1. Several new enhancements, which include: 
 * Statistics widget
 * Call to action widget
 * Layout components and tweaking layout
 * Color changes
 * Adding toolkit styles, depreciating "color" and "align" with hero component
 * Misc. bug fixes
-We do not speak of 2.4.0. Seriously, 2.4.0 died on arrival due to a faulty deploy script, so I did a hotfix and immediate upgrade to 2.4.1.
+
 * Examples: https://cdn.brand.illinois.edu/toolkit/2.4/examples/index.html or https://cdn.toolkit.illinois.edu/2.4/examples/index.html
 * Codepen: https://codepen.io/collection/xKOVye
 
