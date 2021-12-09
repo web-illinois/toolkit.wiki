@@ -19,8 +19,8 @@ To find sections you should particularly update for your site, look for ((things
 
 <!-- Illinois Toolkit -->
 <link rel="icon" href="https://cdn.brand.illinois.edu/favicon.ico">
-<link rel="stylesheet" href="https://cdn.brand.illinois.edu/toolkit/dev/toolkit.css" media="all">
-<script src="https://cdn.brand.illinois.edu/toolkit/dev/toolkit.js"></script>
+<link rel="stylesheet" href="https://cdn.toolkit.illinois.edu/2/toolkit.css" media="all">
+<script src="https://cdn.toolkit.illinois.edu/2/toolkit.js"></script>
 
 <!-- SkipTo link -->
 <script src="https://cdn.disability.illinois.edu/skipto.min.js"></script>
