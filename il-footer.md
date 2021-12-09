@@ -5,7 +5,8 @@
 - **Type:** Custom Element
 - **Introduced in:** v2.3.0; 9/29/2021
 - **Depreciated:** No
-- **Dev Codepen:**https://codepen.io/il-toolkit/pen/XWgBzzX
+- **Component Builder** (to assemble a footer using your own site content): https://builder.toolkit.illinois.edu/prod/footer/index.html
+- **Dev Codepen** (to experiment with all the code): https://codepen.io/il-toolkit/pen/XWgBzzX
 
 
 ### Image
