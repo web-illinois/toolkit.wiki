@@ -6,7 +6,8 @@
 * **Type:** Custom Element
 * **Introduced in:** v2.3.0; 9/29/2021
 * **Deprecated?:** No
-* **Dev Codepen:** https://codepen.io/il-toolkit/pen/XWgBzzX
+* **Component Builder** (to create a card using your own image and content): https://builder.toolkit.illinois.edu/prod/clickable-card/index.html
+* **Dev Codepen** (to experiment with all the code): https://codepen.io/il-toolkit/pen/XWgBzzX
 * **Examples of all variations:** TBD 
 
 
