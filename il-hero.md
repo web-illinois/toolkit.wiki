@@ -1,8 +1,8 @@
 # `<il-hero>`
 
 The hero component is used at the top of major site pages.
-
-Dev Codepen: https://codepen.io/il-toolkit/pen/NWjQpyO
+* **Component Builder** (to create a hero block with your own image and text): https://builder.toolkit.illinois.edu/prod/hero-image/index.html
+* **Dev Codepen** (to experiment with all the code): https://codepen.io/il-toolkit/pen/NWjQpyO
 
 Example image (ver. 2.3, Oct. 5, 2021, [more styles are also available at Examples under Components:Hero](https://cdn.brand.illinois.edu/toolkit/dev/examples/index.html))
 <br>
