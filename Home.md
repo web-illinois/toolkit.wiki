@@ -9,7 +9,7 @@ The sidebar to the right has a list of components and how to use them. The sideb
 
 ## Notes 
 
-### 10/25/2021
+### 12/09/2021
 
 Version 2.4 (2.4.1) is up and running, and major version 2 has been upgraded to 2.4.1. We do not speak of 2.4.0. Seriously, 2.4.0 died on arrival due to a faulty deploy script, so I did a hotfix and immediate upgrade to 2.4.1. Several new enhancements, which include: 
 * Statistics widget
@@ -19,8 +19,11 @@ Version 2.4 (2.4.1) is up and running, and major version 2 has been upgraded to 
 * Adding toolkit styles, depreciating "color" and "align" with hero component
 * Misc. bug fixes
 
+Version 2.4 links: 
 * Examples: https://cdn.brand.illinois.edu/toolkit/2.4/examples/index.html or https://cdn.toolkit.illinois.edu/2.4/examples/index.html
 * Codepen: https://codepen.io/collection/xKOVye
+
+### 10/25/2021
 
 Version 2.3 (2.3.1) is up and running, and major version 2 has been upgraded to 2.3.1. No new enhancements. Fixes:
 * Clickable cards, image feature, video feature -- has a default to ensure that all cards/features in a flex or grid will fill to the bottom and not be ragged, There is a CSS variable if it needs to change. 
