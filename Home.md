@@ -4,12 +4,23 @@ The sidebar to the right has a list of components and how to use them. The sideb
 
 ## Helpful links
 
-* [Examples](https://cdn.brand.illinois.edu/toolkit/dev/examples/index.html): This includes screenshots and real-life examples, pulling from the dev code.
+* [Examples](https://dev.toolkit.illinois.edu/latest/examples/index.html): This includes screenshots and real-life examples, pulling from the dev code.
 * [Codepen](https://go.illinois.edu/webtoolkit-codepen): This allows you to add your own content and see how it works, also pulling from the dev code. You can also access [the entire il-toolkit codepen](https://codepen.io/il-toolkit), which also has the minor production versions.
 
 ## Notes 
 
 ### 10/25/2021
+
+Version 2.4 (2.4.1) is up and running, and major version 2 has been upgraded to 2.4.1. Several new enhancements, which include: 
+* Statistics widget
+* Call to action widget
+* Layout components and tweaking layout
+* Color changes
+* Adding toolkit styles, depreciating "color" and "align" with hero component
+* Misc. bug fixes
+We do not speak of 2.4.0. Seriously, 2.4.0 died on arrival due to a faulty deploy script, so I did a hotfix and immediate upgrade to 2.4.1.
+* Examples: https://cdn.brand.illinois.edu/toolkit/2.4/examples/index.html or https://cdn.toolkit.illinois.edu/2.4/examples/index.html
+* Codepen: https://codepen.io/collection/xKOVye
 
 Version 2.3 (2.3.1) is up and running, and major version 2 has been upgraded to 2.3.1. No new enhancements. Fixes:
 * Clickable cards, image feature, video feature -- has a default to ensure that all cards/features in a flex or grid will fill to the bottom and not be ragged, There is a CSS variable if it needs to change. 
