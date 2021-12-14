@@ -50,10 +50,10 @@ Section components allow you to group portions of your page. You can create sect
 </il-page>
 ````
 
-By default, the contents of a section will take up the full width of the page. In some cases, you may want to restrict the maximum width of section contents to increase the readability of large sections of text. To constrain the contents of a section to a fixed width, use the `il-width-fixed` class:
+By default, the contents of a section will take up the full width of the page. In some cases, you may want to restrict the maximum width of section contents to increase the readability of large sections of text. To constrain the contents of a section to a fixed width, use the `il-fixed-width` class:
 
 ````html
-<il-section class="il-width-fixed">
+<il-section class="il-fixed-width">
   <!-- The contents of this section will have a fixed width -->
 </il-section>
 ````
