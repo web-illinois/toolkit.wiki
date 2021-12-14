@@ -31,3 +31,29 @@ The page component has content slots for the page header and footer:
 
 </il-page>
 ````
+
+## Adding page sections
+
+Section components allow you to group portions of your page. You can create sections using the `<il-section>` element:
+
+````html
+<il-page>
+
+  <il-section>
+    <!-- Content for the first section goes here -->
+  </il-section>
+
+  <il-section>
+    <!-- Content for the second section goes here -->
+  </il-section>
+
+</il-page>
+````
+
+By default, the contents of a section will take up the full width of the page. In some cases, you may want to restrict the maximum width of section contents to increase the readability of large sections of text. To constrain the contents of a section to a fixed width, use the `il-width-fixed` class:
+
+````html
+<il-section class="il-width-fixed">
+  <!-- The contents of this section will have a fixed width -->
+</il-section>
+````
