@@ -9,10 +9,7 @@
 ### Usage
 
 * [Getting started](Getting-started)
-* Creating a page
-* Adding a header
-* Adding a footer
-* Adding a section navigation
+* [Using the layout system](Using-the-layout-system)
 
 ### CSS classes
 
