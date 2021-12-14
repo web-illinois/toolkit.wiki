@@ -57,3 +57,19 @@ By default, the contents of a section will take up the full width of the page. I
   <!-- The contents of this section will have a fixed width -->
 </il-section>
 ````
+
+## Creating a section with a sidebar
+
+To use a sidebar with a content section, use the `<il-section-with-sidebar>` element:
+
+````html
+<il-section-with-sidebar>
+
+  <div slot="sidebar">
+    <!-- The content of the sidebar goes here -->
+  </div>
+
+  <!-- The main content of the section is placed here, outside of the sidebar content slot -->
+
+</il-section>
+````
