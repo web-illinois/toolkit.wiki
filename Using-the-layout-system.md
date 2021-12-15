@@ -71,5 +71,5 @@ To use a sidebar with a content section, use the `<il-section-with-sidebar>` ele
 
   <!-- The main content of the section is placed here, outside of the sidebar content slot -->
 
-</il-section>
+</il-section-with-sidebar>
 ````
