@@ -34,7 +34,3 @@
 * [il-section-nav](il-section-nav)
 * [il-unit-wordmark](il-unit-wordmark)
 * [il-video-feature](il-video-feature)
-
-### CDN and resources
-* [Toolkit - includes paths](Toolkit)
-* [HTML Test Page](HTML-Test-Page)
