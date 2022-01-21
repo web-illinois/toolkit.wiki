@@ -10,8 +10,8 @@ We are using the [Semantic Versioning specification](https://semver.org/) for ou
 
 The toolkit has the following paths:
 
-* ht<span>tps</span>://cdn.toolkit.illinois.edu/x <br>The latest major version. This is the recommended path for users that want new functionality without changing their HTML code. *Use this if you don't know which path to use.*
-* ht<span>tps</span>://cdn.toolkit.illinois.edu/x.y <br>The latest minor version. This is the recommended path for users that want to work with a specific minor version but don't want to change their HTML code to get patch releases / bug fixes. 
+* ht<span>tps</span>://cdn.toolkit.illinois.edu/x <br>The latest major version. This is the recommended path for users that want new functionality without changing their HTML code. 
+* ht<span>tps</span>://cdn.toolkit.illinois.edu/x.y <br>The latest minor version. This is the recommended path for users that want to work with a specific minor version but don't want to change their HTML code to get patch releases / bug fixes. *Use this if you don't know which path to use.*
 * ht<span>tps</span>://cdn.toolkit.illinois.edu/x.y.z <br>A specific version. Use this if you are concerned about upgrades and will not change the website, or you are coding with the intent that specific bugs will be in the code. 
 * ht<span>tps</span>://dev.toolkit.illinois.edu/latest <br>The latest development version. Use this if you are testing new features for an upcoming release. 
 
