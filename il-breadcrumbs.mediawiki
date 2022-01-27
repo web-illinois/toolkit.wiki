@@ -11,9 +11,9 @@ Example image (ver. 2.4, Dec. 8, 2021), more examples are available at [[Breadcr
 [[https://raw.githubusercontent.com/web-illinois/toolkit/main/documentation-images/components-reference/il-breadcrumbs.png]]
 
 == Try it out: ==
-·      '''Component Builder''' (to see how it works with your own page links): <nowiki>https://builder.toolkit.illinois.edu/prod/breadcrumbs/index.html</nowiki>
+·      '''Component Builder''' (to see how it works with your own page links): https://builder.toolkit.illinois.edu/prod/breadcrumbs/index.html
 
-·      '''Dev Codepen''' (to experiment with all the code): <nowiki>https://codepen.io/il-toolkit/pen/BaRXRNM</nowiki>
+·      '''Dev Codepen''' (to experiment with all the code): https://codepen.io/il-toolkit/pen/BaRXRNM
 
 == Recommended patterns: ==
 ·      The entire group of breadcrumbs should be enclosed within the <il-breadcrumbs> tag.
