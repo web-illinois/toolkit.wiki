@@ -27,6 +27,7 @@ Example image (ver. 2.4, Dec. 8, 2021), more examples are available at [[Breadcr
 ·      The current page item should contain the “current” tag in code and should not be linked, since following a link to the current page would just reload the page.
 
 Example code that produces a result like this screen shot:
+[[https://raw.githubusercontent.com/web-illinois/toolkit/main/documentation-images/components-reference/il-breadcrumbs.png]]
 
 <nowiki>
 <il-breadcrumbs>
