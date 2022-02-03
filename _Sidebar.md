@@ -21,6 +21,7 @@
 * [il-back-to-top](il-back-to-top)
 * [il-breadcrumbs](il-breadcrumbs)
 * [il-breadcrumbs-page](il-breadcrumbs-page)
+* [il-call-to-action](il-call-to-action)
 * [il-clickable-card](il-clickable-card)
 * [il-footer](il-footer)
 * [il-header](il-header)
