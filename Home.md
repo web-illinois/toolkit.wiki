@@ -9,6 +9,18 @@ The sidebar to the right has a list of components and how to use them. The sideb
 
 ## Notes 
 
+### 02/08/2022
+
+Version 2.6 (2.6.0) is up and running, and major version 2 has been upgraded to 2.6.0. 
+
+This release contains:
+* il-page-title, a new component that has faded text over an image.
+* an overlay feature to il-image-feature.
+* formatting issue fixes
+* minor bug fixes and API enhancements
+
+Part of this update includes revising the codepen. We're not going to keep older version of the codepen out there -- instead, we're going to have one version that reflects the major version ("2"). The codepen collection is at https://codepen.io/collection/xKOVye. 
+
 ### 12/09/2021
 
 Version 2.4 (2.4.1) is up and running, and major version 2 has been upgraded to 2.4.1. We do not speak of 2.4.0. Seriously, 2.4.0 died on arrival due to a faulty deploy script, so I did a hotfix and immediate upgrade to 2.4.1. Several new enhancements, which include: 
