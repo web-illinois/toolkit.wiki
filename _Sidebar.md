@@ -30,6 +30,7 @@
 * [il-nav](il-nav)
 * [il-nav-link](il-nav-link)
 * [il-nav-section](il-nav-section)
+* [il-page-title](il-page-title)
 * [il-pagination](il-pagination)
 * [il-search](il-search)
 * [il-section-nav](il-section-nav)
