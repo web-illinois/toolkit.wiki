@@ -9,6 +9,16 @@ The sidebar to the right has a list of components and how to use them. The sideb
 
 ## Notes 
 
+### 02/15/2022
+
+Version 2.6 has been pushed to 2.6.1, and major version 2 has been upgraded to 2.6.1.
+
+This release contains:
+* Update copyright date
+* Fix button colors if visited link and inside "il-formatted" class
+
+Because this is just a patch upgrade, the codepen collection and toolkit builder has not changed. Codepen is available at https://codepen.io/collection/xKOVye and the toolkit builder is at https://builder.toolkit.illinois.edu/.
+
 ### 02/08/2022
 
 Version 2.6 (2.6.0) is up and running, and major version 2 has been upgraded to 2.6.0. 
