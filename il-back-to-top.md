@@ -1,3 +1,5 @@
+We're moving! Check out the [[Help.Toolkit Back to Top page|https://help.toolkit.illinois.edu/back-to-top/]] for the latest.
+
 # `<il-back-to-top>`
 
 ## Overview
