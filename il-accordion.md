@@ -1,5 +1,7 @@
 # ``<div class="il-accordion">``
 
+(We're moving! Check out the new documentation over at [[https://help.toolkit.illinois.edu/accordion/]].)
+
 ## Overview
 
 * **Description:** <il-accordion> is a class surrounding the details/summary tag that makes the grouped details / summary work like an accordion. 
