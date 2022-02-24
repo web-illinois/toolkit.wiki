@@ -1,5 +1,7 @@
 # `<il-search>`
 
+We're moving! Check out the newest documentation at the [help.toolkit site](https://help.toolkit.illinois.edu/search/).
+
 This is a component within the header section
 
 Example image (ver. 2.4, Dec. 8, 2021, more styles are available at [Examples under Components:Search](https://cdn.brand.illinois.edu/toolkit/2/examples/index.html))
