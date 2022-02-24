@@ -1,5 +1,7 @@
 # `<il-nav-section>`
 
+(We're moving! Check out [the navigation documentation over at help.toolkit](https://help.toolkit.illinois.edu/menu-navigation/).)
+
 Navigation sections are part of the [navigation component](il-nav) that represent groups of links to site pages.
 
 Example image (ver. 2.3, Oct. 5, 2021, [more styles are also available at Examples under Components:Navigation](https://cdn.brand.illinois.edu/toolkit/dev/examples/index.html))
