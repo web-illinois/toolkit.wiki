@@ -6,7 +6,7 @@
 * **Type:** Custom Element
 * **Introduced in:** v2.6.0; 02/08/2022
 * **Deprecated?:** No
-* **Component Builder** (to create a card using your own image and content): https://builder.toolkit.illinois.edu/prod/il-page-title/index.html
+* **Component Builder** (to create a card using your own image and content): https://builder.toolkit.illinois.edu/prod/page-title/index.html
 * **Dev Codepen** (to experiment with all the code): https://codepen.io/il-toolkit/pen/WNXpogq
 * **Examples of all variations:** TBD 
 
