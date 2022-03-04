@@ -9,6 +9,14 @@ The sidebar to the right has a list of components and how to use them. The sideb
 
 ## Notes 
 
+### 03/04/2022
+Version 2.7.0 is released, and major version 2 has been upgraded to 2.7.0
+
+This release contains: 
+* Cleanup for components
+* Fixes for clickable card margin
+* Clean up how images are handled in clickable cards and image features
+
 ### 02/15/2022
 
 Version 2.6 has been pushed to 2.6.1, and major version 2 has been upgraded to 2.6.1.
