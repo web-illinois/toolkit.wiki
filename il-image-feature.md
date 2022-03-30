@@ -1,5 +1,7 @@
 # `<il-image-feature>`
 
+(We're moving, and this wiki page is out of date! Check out our new content over at [[https://help.toolkit.illinois.edu/image-feature/]].)
+
 The Image Feature component adds a picture on one side and text with a background on the other side. 
 
 Dev Codepen: https://codepen.io/il-toolkit/pen/PomJdrE
