@@ -9,6 +9,13 @@ The sidebar to the right has a list of components and how to use them. The sideb
 
 ## Notes 
 
+### 03/31/2022
+Version 2.7.1 is released, and minor version 2.7 has been upgraded to 2.7.1
+
+This release contains: 
+* A bug where hover/focus was not displayed on visited links
+* Cleanup on the image and video feature
+
 ### 03/04/2022
 Version 2.7.0 is released, and major version 2 has been upgraded to 2.7.0
 
