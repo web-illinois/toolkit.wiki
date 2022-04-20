@@ -1,5 +1,7 @@
 # `<il-clickable-card>`
 
+We're moving! Check out the new documentation at [Toolkit Help](https://help.toolkit.illinois.edu/component/clickable-card/).
+
 ## Overview
 
 * **Description:** Groups an image, link, and text into a nice looking accessible card. The image will be on top, and the text underneath. The entire component will act as a link.
