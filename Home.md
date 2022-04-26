@@ -9,6 +9,19 @@ The sidebar to the right has a list of components and how to use them. The sideb
 
 ## Notes 
 
+### 04/26/2022
+Version 2.7.3 is released, and minor version 2.7 has been upgraded to 2.7.3
+
+This release contains: 
+* Fixed issue where il-section-nav does not collapse / expand when moving around inside il-section-with-sidebar
+* Added right border on unstyled tables
+
+### 04/14/2022
+Version 2.7.2 is released, and minor version 2.7 has been upgraded to 2.7.2
+
+This release contains: 
+* Fixed a bug where tables would overflow the available space when placed inside accordions
+
 ### 03/31/2022
 Version 2.7.1 is released, and minor version 2.7 has been upgraded to 2.7.1
 
