@@ -1,5 +1,7 @@
 # `<il-header>`
 
+(We're moving! Check out the new documentation at [Help.toolkit Header](https://help.toolkit.illinois.edu/component/header/).)
+
 The header component should be included at the top of every page on your website. It identifies the site, and can contain your site navigation, search form, and other important links.
 
 * **Component Builder** (to create a header using your content): https://builder.toolkit.illinois.edu/prod/header/index.html
