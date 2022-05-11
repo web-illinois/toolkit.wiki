@@ -1,5 +1,7 @@
  # `<il-footer>`
 
+(We're moving! Check out the latest at https://help.toolkit.illinois.edu.)
+
 ## Overview
 - **Description:** The footer component should be included at the bottom of every page of your website. It identifies the unit that administers the site, and can contain multiple sets of links and additional information.
 - **Type:** Custom Element
