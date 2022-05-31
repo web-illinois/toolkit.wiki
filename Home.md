@@ -9,6 +9,15 @@ The sidebar to the right has a list of components and how to use them. The sideb
 
 ## Notes 
 
+### 05/27/2022
+Version 2.8.0 is released.  
+
+This release contains:
+* Adjust hero text shadow 
+* Issue where page title is overlapping over menu navigation
+* Button borders do not change over hover or focus (to prevent a "shrink" illusion when hovered over over white background)
+* Added a "il-wp-block-editor-content" class that when combined with "il-formatted", it won't force the :first-child to be flush against the previous element. 
+
 ### 04/26/2022
 Version 2.7.3 is released, and minor version 2.7 has been upgraded to 2.7.3
 
