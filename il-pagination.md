@@ -1,5 +1,7 @@
 # `<il-pagination>`
 
+(We're moving - check out the new page at https://help.toolkit.illinois.edu/component/pagination/ for the latest.)
+
 ## Overview
 - **Description:** The pagination component creates a set of links for navigating paged content.
 - **Type:** Custom Element
