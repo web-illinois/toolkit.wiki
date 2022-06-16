@@ -1,5 +1,7 @@
 # `<il-video-feature>`
 
+We're moving - check out the new docs at https://help.toolkit.illinois.edu/component/video-feature/ .
+
 The Video Feature component adds an externally-hosted video on one side and text with a background on the other side. 
 
 Dev Codepen: https://codepen.io/il-toolkit/pen/qBjgYGa
