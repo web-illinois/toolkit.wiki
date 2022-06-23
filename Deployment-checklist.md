@@ -17,7 +17,6 @@ In the main branch:
 In the develop branch:
 
 * Merge changes from the main branch
-* Update the `package.json` file with the new dev version number (e.g. `2.10-dev`)
 * Commit all changes
 
 After the release:
