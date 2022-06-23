@@ -12,6 +12,7 @@ In the release branch:
 In the main branch:
 
 * Merge changes from the release branch
+* Commit changes and tag the commit with the release version
 
 In the develop branch:
 
