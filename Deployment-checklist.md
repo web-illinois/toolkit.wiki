@@ -12,7 +12,9 @@ In the release branch:
 In the main branch:
 
 * Merge changes from the release branch
-* Commit changes and tag the commit with the release version
+* Merging the changes to main will trigger the major version deploy. Confirm this action succeeded. 
+* Commit changes and tag the commit with the release version. 
+* Creating the tag will trigger the minor and patch version deploy. Confirm this action succeeded. 
 
 In the develop branch:
 
@@ -25,3 +27,8 @@ After the release:
 * Send a release announcement email to the toolkit mailing list
 * Update Codepen to use the new release version
 * Update the builder
+
+If anything goes wrong with the deploys:
+* Re-run the deploy by clicking on the "Re-run all jobs" button. 
+* Run the deploy_production_workflow workflow by choosing it and click the "Run workflow". You will be prompted to choose the branch and enter the version number. You will need to run this for each deploy you are doing (major, minor, patch). 
+
