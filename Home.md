@@ -7,7 +7,13 @@ The sidebar to the right has a list of components and how to use them. The sideb
 * [Examples](https://dev.toolkit.illinois.edu/latest/examples/index.html): This includes screenshots and real-life examples, pulling from the dev code.
 * [Codepen](https://go.illinois.edu/webtoolkit-codepen): This allows you to add your own content and see how it works, also pulling from the dev code. You can also access [the entire il-toolkit codepen](https://codepen.io/il-toolkit), which also has the minor production versions.
 
+## Latest release information
+
+See [the Releases page](https://github.com/web-illinois/toolkit/releases) for the latest updates.
+
 ## Notes 
+### 10/27/2022
+We're now up to release 2.13. See [the Releases page](https://github.com/web-illinois/toolkit/releases) for the latest updates.
 
 ### 05/27/2022
 Version 2.8.0 is released.  
